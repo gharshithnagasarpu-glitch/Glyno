@@ -1,0 +1,26 @@
+ref,part,face,x_mm,y_mm,span_x_mm,span_y_mm,z_min_mm,z_max_mm,role
+U1,MDBT50Q-U1MV2,top,11.5,1.8,10.9,16,3.8,6.4,BLE module with U.FL mating allowance
+U2,MAX30102EFD+T,bottom,0,0,5.8,3.5,1.40,3.00,Optical package at wrist window
+U3,BMI270,top,0,0,3.2,2.7,3.8,4.8,Motion sensor
+U4,TMP117MAIDRVR,flex,-12,0,5,4,1.70,2.90,Insulated wrist temperature island
+U5,TMP117MAIDRVR,top,-6,6.6,2.3,2.3,3.8,4.8,Internal temperature monitor
+SW1,EVQ-PUL02K,top,0.8,-9,7.2,4.2,3.8,5.6,Button body and actuator allowance
+FS1,34-00004,base,14.18,-3.05,16.2,8.2,2.15,2.55,Contact force strip and solder tabs
+M1,VC0625B001L,shelf,-13.5,5.5,6.3,6.3,7.4,10.15,Motor and mounting tape
+U6,DRV2605LDGSR,top,-14.6,6.1,3.4,5.3,3.8,5.2,ERM driver
+U7,BQ25180YBGR,top,-13.5,-5.5,4,4,3.8,5.0,Charger and provisional thermal contact stack
+U8,BQ51003YFPR,top,-6.7,-4.5,3.3,3.3,3.8,4.9,Wireless receiver IC
+U9,TPS63031DSKR,top,-4.8,1.6,3,3,3.8,5.0,3.3 V buck boost
+L1,LQM2MPN2R2MG0L,top,-8.3,1.6,2.6,2.3,3.8,5.2,Buck boost inductor candidate
+U10,TPS7A2018PDBVR,top,-6.6,-8.4,3.2,3.1,3.8,5.4,Optical 1.8 V regulator
+U11,TCA9406DCUR,top,0.3,5.2,2.5,3.4,3.8,5.15,I2C translator to optical sensor
+U12,MAX17048G+T10,top,-2.4,-4.0,2.5,2.5,3.8,4.8,Cell fuel gauge
+U13,TPS22916CYFPR,top,-2.4,7.8,1.8,1.8,3.8,4.8,Switched optical LED rail
+ANT1,206994-0100,end_wall,22.8,0,0.45,15.8,5.1,11.7,Flex antenna and bond allowance
+J1,BAT solder pads,top,-9,8.5,2.4,2.8,3.8,4.8,Protected cell leads
+J2,RX solder pads,top,-2,9.7,4.2,1.4,3.8,4.8,Receiver coil leads
+J3,MOTOR solder pads,top,-14,9.9,4,1.4,3.8,4.8,Motor pair
+J4,TEMP flex pads,bottom,-12,3.3,4.6,1.5,2.55,3.00,Wrist temperature flex tail
+J5,FORCE solder pads,bottom,14.3,1.8,4.1,1.6,2.55,3.00,Force tail pigtail
+J6,Service pogo pads,top,11.8,-8.4,10,3.8,3.8,3.9,SWD reset target reference and ground
+U14,NCU15XH103F60RC,battery_top,12,0,4,3,11.6,12.3,Cell thermistor flex and electrical insulation allowance

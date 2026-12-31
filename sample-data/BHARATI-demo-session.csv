@@ -1,0 +1,16 @@
+received_utc,source,simulated,uptime_ms,steps,moving,pulse_bpm,acceleration_mg,wrist_c,battery_percent,pressure_hpa
+2026-11-15T17:01:19.324Z,Local simulator,true,0,0,false,70,1000,32.7,82,956
+2026-11-15T17:01:20.326Z,Local simulator,true,1001,0,false,71,1000,32.71,82,956.1
+2026-11-15T17:01:21.326Z,Local simulator,true,2001,0,false,72,1000,32.72,82,956.2
+2026-11-15T17:01:22.326Z,Local simulator,true,3001,0,false,73,1000,32.73,82,956.3
+2026-11-15T17:01:23.326Z,Local simulator,true,4002,0,false,74,1000,32.74,82,956.4
+2026-11-15T17:01:24.326Z,Local simulator,true,5001,0,false,75,1000,32.75,82,956.5
+2026-11-15T17:01:25.325Z,Local simulator,true,6001,0,false,76,1000,32.76,82,956.6
+2026-11-15T17:01:26.326Z,Local simulator,true,7002,0,false,70,1000,32.77,82,956.7
+2026-11-15T17:01:27.326Z,Local simulator,true,8001,0,false,71,1000,32.78,82,956.8
+2026-11-15T17:01:28.326Z,Local simulator,true,9002,0,false,72,1000,32.79,82,956.9
+2026-11-15T17:01:29.326Z,Local simulator,true,10002,0,true,91,1360,32.8,82,957
+2026-11-15T17:01:30.327Z,Local simulator,true,11002,2,true,92,1400,32.81,82,956
+2026-11-15T17:01:31.326Z,Local simulator,true,12002,4,true,93,1200,32.82,82,956.1
+2026-11-15T17:01:32.326Z,Local simulator,true,13002,6,true,94,1240,32.83,82,956.2
+2026-11-15T17:01:33.326Z,Local simulator,true,14002,8,true,88,1280,32.84,82,956.3

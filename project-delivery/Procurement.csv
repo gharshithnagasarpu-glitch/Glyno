@@ -1,0 +1,4 @@
+ID,Budget bucket,Item,Supplier,Quantity,Listed unit INR,Delivered INR,Loan status,FIC approval reference,Committed INR,Paid INR,Original receipt reference,Inventory location,Status
+P01,Wearable,Seeed Studio XIAO ESP32C3,Robocraze,1,875,,Pending,,0,0,,,Proposed
+P02,Wearable,MAX30102 TIFSS0212,Robocraze,1,249,,Pending,,0,0,,,Proposed
+P03,Wearable,GY-521 MPU6050,Radio Market,1,175,,Pending,,0,0,,,Proposed

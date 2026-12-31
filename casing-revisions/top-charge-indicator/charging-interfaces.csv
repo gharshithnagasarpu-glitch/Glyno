@@ -1,0 +1,23 @@
+board,source,net,destination,reference_basis
+Puck,USB-C A4 A9 B4 B9,USB_5V,Input fuse and ferrite to VIN_F,TN1442 Figure 11 with USB-C replacing Micro-B
+Puck,USB-C A5,CC1,Independent 5.1 kΩ Rd to return,USB-C sink only
+Puck,USB-C B5,CC2,Independent 5.1 kΩ Rd to return,USB-C sink only
+Puck,TX U1 A4 A5 B4 B5 C3,TX_VINV,Inverter supply bypass at balls,TN1442 Figure 12
+Puck,TX U1 A6 A7 B6 B7,TX_AC1,Series resonant capacitor bank then transmitter coil,TN1442 Figure 12
+Puck,TX U1 A2 A3 B2 B3,TX_AC2,Transmitter coil return,TN1442 Figure 12
+Puck,TX U1 E7,TX_BOOT1,47 nF to TX_AC1,TN1442 Figure 11
+Puck,TX U1 C1,TX_BOOT2,47 nF to TX_AC2,TN1442 Figure 11
+Puck,TX U1 F1,TX_VS,Reference ASK demodulation network,TN1442 Figure 12
+Puck,TX U1 F8,TX_NTC,Reference thermistor and bias circuit,TN1442 Figure 11
+Puck,TX U1 J8,TX_CFG_SDA,Local test pads and reference pull-up,TN1442 Figure 12
+Puck,TX U1 H8,TX_CFG_SCL,Local test pads and reference pull-up,TN1442 Figure 12
+Puck,TX U1 J6,TX_RESET_N,Local service pads and reference bias,TN1442 Figure 12
+Band,RX U8 B4 B5 C4 C5,RX_AC1,Series resonant capacitor bank then receiver coil,DS14078 Table 1 and TN1440 Rev 2 Fig 13
+Band,RX U8 B1 B2 C1 C2,RX_AC2,Receiver coil return,DS14078 Table 1
+Band,RX U8 B3,RX_BOOT1,47 nF to RX_AC1,DS14078 Table 1
+Band,RX U8 C3,RX_BOOT2,47 nF to RX_AC2,DS14078 Table 1
+Band,RX U8 D1 D2 D3 D4 D5,RX_RECT,Rectifier bypass and reference clamp network,TN1440 Rev 2 Fig 13
+Band,RX U8 E1 E2,WIRELESS_5V,BQ25180 IN with local decoupling and test point,TN1440 Rev 2 output target
+Band,RX U8 F1,RX_NTC,Reference receiver thermistor independent of battery thermistor,TN1440 Rev 2 Fig 13
+Band,RX U8 G5,RX_CFG_SDA,Service pads with isolation from host bus during bring-up,DS14078 section 8 7-bit address 0x61
+Band,RX U8 H5,RX_CFG_SCL,Service pads with isolation from host bus during bring-up,DS14078 section 8

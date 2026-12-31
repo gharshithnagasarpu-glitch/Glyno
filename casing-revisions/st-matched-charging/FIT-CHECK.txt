@@ -1,0 +1,8 @@
+OpenSCAD closure check: only the witness cube has solid volume.
+band-shell.stl: 6472 facets, closed edge topology.
+band-base.stl: 3796 facets, closed edge topology.
+puck-body.stl: 2948 facets, closed edge topology.
+puck-lid.stl: 812 facets, closed edge topology.
+thermal-bridge-fit-gauge.stl: 12 facets, closed edge topology.
+25 band component envelopes: no pairwise volume overlap.
+Mechanical verification only. Electrical ERC, DRC, assembly and power checks remain pending.

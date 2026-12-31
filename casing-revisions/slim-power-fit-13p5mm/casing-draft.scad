@@ -1,0 +1,144 @@
+// BHARATI protected-power and thermal fit study, 20 mm strap. All dimensions in mm.
+// Select "shell" or "base" for individual exports in print orientation.
+view = "exploded"; // [exploded, closed, shell, base, layout]
+wall = 1.4;
+roof = 1.2;
+shoulder = 3.2;
+base_thickness = 1.2;
+outer_radius = 9;
+board = [40,22,0.8];       // bare PCB
+board_top_parts = 2.4;     // conservative full-board component keepout
+cell = [24,20,4.4];        // provisional pouch envelope, excluding remote protection bay
+protection_bay = [10,8,2.5]; // current cutoff/protection hardware allowance
+thermal_land = [12,8,0.8];   // spreader and dielectric interface envelope
+bay_center = [-14,5.5];
+land_center = [-14,-5.5];
+board_to_cell_min = 0.8;     // nominal separation only, check cell supplier requirements
+sensor = [14,10,1.2];      // placeholder including its carrier
+window = [12,8];
+cell_center_x = 6;
+pocket_gap = 0.5;          // each side of sensor and cell
+roof_pad = 1.0;            // provisional thermistor, insulation and cell allowance
+sensor_to_board = 0.4;
+strap_width = 20;
+strap_side_clearance = 0.10;
+pin_socket_d = 1.10;       // provisional until measured on the supplied pin
+pin_socket_depth = 1.30;  // measured from the inner lug face
+pin_center_x = 29;
+pin_center_z = 4.3;
+lug_thickness = 4.4;
+lug_radius = lug_thickness/2;
+lug_height = 5.2;
+lip_gap = 0.35;            // removable base to shell clearance per side
+$fn = 64;
+eps = 0.02;
+
+board_z = base_thickness+sensor.z+sensor_to_board;
+board_top = board_z+board.z+board_top_parts;
+minimum_body_height = board_top+board_to_cell_min+cell.z+roof_pad+roof;
+body = [50,31,ceil(minimum_body_height*2)/2];
+inside = [body.x-2*wall,body.y-2*wall];
+roof_z = body.z-roof;
+cell_z = roof_z-roof_pad-cell.z;
+assert(cell_z-board_top >= board_to_cell_min-eps, "Insufficient board-to-cell separation.");
+assert(bay_center.x+protection_bay.x/2 < cell_center_x-cell.x/2, "Protection bay overlaps cell.");
+assert(land_center.x+thermal_land.x/2 < cell_center_x-cell.x/2, "Thermal land overlaps cell.");
+assert(window.x < sensor.x && window.y < sensor.y, "Sensor needs a bearing surface around the window.");
+assert(sensor.x+2*(pocket_gap+1) < board.x-5 && sensor.y+2*(pocket_gap+1) < board.y-5, "Sensor pocket conflicts with board supports.");
+
+module plate(size,r,h) {
+    linear_extrude(h) offset(r=r) square([size.x-2*r,size.y-2*r],center=true);
+}
+module envelope(size,z,x=0,y=0) {
+    translate([x-size.x/2,y-size.y/2,z]) cube(size);
+}
+// Short side fences leave both ends open for lead exits and inspection.
+module fences(size,z,h,x=0) {
+    for (side=[-1,1])
+        translate([x,side*(size.y/2+pocket_gap+0.5),z+h/2])
+            cube([size.x-2,1,h],center=true);
+}
+// Quarter-round shoulder with a flat central land. The inner shoulder follows
+// the outside contour to retain material around the perimeter.
+module ring_slice(size,r,z,inset) {
+    translate([0,0,z]) plate([size.x-2*inset,size.y-2*inset],r-inset,eps);
+}
+module softened_body(size,r,start,top,bend) {
+    transition = top-bend;
+    translate([0,0,start]) plate(size,r,transition-start);
+    for(i=[0:7]) hull() {
+        for(j=[i,i+1]) let(a=90*j/8)
+            ring_slice(size,r,transition+(bend-eps)*sin(a),bend*(1-cos(a)));
+    }
+}
+lug_face_y = strap_width/2+strap_side_clearance;
+assert(pin_socket_depth+1 < lug_thickness);
+assert(pin_socket_d < lug_height-2);
+
+module strap_lugs() {
+    for (end=[-1,1],side=[-1,1])
+        scale([end,side,1])
+        translate([0,lug_face_y,pin_center_z-lug_height/2])
+        intersection() {
+            // A wide rounded root merges with the short-end shell wall.
+            hull() {
+                for(x=[body.x/2-2.5,pin_center_x])
+                    translate([x,lug_thickness/2,0]) cylinder(r=lug_radius,h=lug_height);
+            }
+            translate([body.x/2-6,0,-eps]) cube([16,lug_thickness,lug_height+2*eps]);
+        }
+}
+module pin_sockets() {
+    for (x=[-pin_center_x,pin_center_x],side=[-1,1])
+        translate([x,side*(lug_face_y-eps),pin_center_z])
+            rotate([-side*90,0,0])
+                cylinder(d=pin_socket_d,h=pin_socket_depth+eps);
+}
+module cover() {
+    difference() {
+        union() {
+            softened_body(body,outer_radius,base_thickness,body.z,shoulder);
+            strap_lugs();
+        }
+        softened_body(inside,outer_radius-wall,base_thickness-eps,roof_z,shoulder-wall);
+        pin_sockets();
+    }
+    fences(cell,roof_z-2,2+eps,cell_center_x);
+    // Low guide ribs mark the insulated spreader footprint inside the roof.
+    translate([land_center.x,land_center.y,0])
+        fences(thermal_land,roof_z-0.55,0.55+eps);
+}
+module bottom() {
+    difference() {
+        union() {
+            plate(body,outer_radius,base_thickness);
+            // A clearance-fit lip locates the cap for unpowered dry fitting.
+            translate([0,0,base_thickness-eps]) difference() {
+                plate([inside.x-2*lip_gap,inside.y-2*lip_gap],outer_radius-wall-lip_gap,1+eps);
+                translate([0,0,-eps]) plate([inside.x-2*lip_gap-2,inside.y-2*lip_gap-2],outer_radius-wall-lip_gap-1,1+4*eps);
+            }
+            for (x=[-1,1],y=[-1,1])
+                translate([x*(board.x/2-2),y*(board.y/2-2),base_thickness-eps])
+                    cylinder(d=3,h=board_z-base_thickness+eps);
+            fences(sensor,base_thickness-eps,sensor.z+eps);
+        }
+        translate([0,0,-eps]) plate(window,1,base_thickness+2*eps);
+    }
+}
+module preview_components(lift=0) {
+    color("Goldenrod") envelope(sensor,base_thickness+lift);
+    color("SeaGreen") envelope(board,board_z+2*lift);
+    color([0.22,0.47,0.42,0.25]) envelope([board.x,board.y,board_top_parts],board_z+board.z+2*lift);
+    color("Silver") envelope(cell,cell_z+3*lift,cell_center_x);
+    color("SteelBlue") envelope(protection_bay,board_top+0.5+3*lift,bay_center.x,bay_center.y);
+    color("Copper") envelope(thermal_land,roof_z-thermal_land.z+4*lift,land_center.x,land_center.y);
+}
+if (view=="base") bottom();
+else if (view=="shell") translate([0,0,body.z]) rotate([180,0,0]) cover();
+else {
+    exploded = view=="exploded" ? 5 : 0;
+    color("DimGray") bottom();
+    preview_components(exploded);
+    if(view!="layout") color([0.18,0.2,0.2,view=="closed"?0.22:0.75])
+        translate([0,0,4*exploded]) cover();
+}

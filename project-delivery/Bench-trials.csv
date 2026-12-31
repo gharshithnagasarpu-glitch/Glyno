@@ -1,0 +1,8 @@
+Trial,Date,Build,Setup and duration,Reference device or manual count,Reference value,Band value,Unit,Signed error band minus reference,Absolute error,Notes,Raw evidence
+PULSE-01,,,,,,,bpm,,,,
+PULSE-02,,,,,,,bpm,,,,
+PULSE-03,,,,,,,bpm,,,,
+WALK-01,,,,,,,steps,,,,
+WALK-02,,,,,,,steps,,,,
+WALK-03,,,,,,,steps,,,,
+CONTACT-01,,,,,,,,,,Record seconds until bpm clears,

@@ -1,0 +1,25 @@
+Glyno showcase enclosure | unpowered appearance and fit mockup
+
+Reference
+https://bharati-band-showcase.gharshith-nagasarpu.chatgpt.site/
+The published model's 1.54:0.78 cover ratio, shallow dome and recessed strap
+entries were used for this 50 x 25.3 x 12.7 mm shell. The chassis has an
+oval underside opening and a separate domed cover with a locating lip.
+
+Import both STL files at 100% in millimetres. The chassis sits wrist-side
+down with the electronics cavity facing upward. Keep the domed cover
+facing upward with the flat locating lip on the bed. Review the cover
+underside and recessed strap openings in the slicer and add removable
+supports if needed. Use a 0.4 mm nozzle, 0.16-0.20 mm layers, 3 walls,
+and the lab's PLA profile as the starting point. Slice on the lab's
+printer profile.
+
+The cover has 0.30 mm nominal clearance per side at its tightest lip
+section. Dry-fit the cover and hold it with removable tape for the mockup.
+Test the nominal 21 mm strap with the 21.6 mm recessed entry. The recesses
+represent the position of the strap ends. Retention hardware, charge-pack
+rails and real electronics fit require a separate physical design check.
+The main cavity is about 21.1 mm wide, so the earlier 22 mm board target
+requires a narrower board or a wider case before electronics integration.
+The mesh check verifies each closed solid and cover clearance in CAD.
+Physical printing and fit are unverified.

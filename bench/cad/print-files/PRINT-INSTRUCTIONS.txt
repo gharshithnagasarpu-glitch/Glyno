@@ -1,0 +1,35 @@
+EARLIER FIT PROTOTYPE. The current appearance concept is in ../previews/bharati-graphite-design.png.
+
+BHARATI V2 — FIT-TEST PRINT SET
+Units: millimetres. Import at 100% scale.
+Print one of each of the four STL files.
+
+01_band_housing.stl — 58 x 31 x 12 mm overall, including loops and rails.
+02_sensor_base.stl — 46 x 29 x 2 mm.
+03_charging_sleeve.stl — 50 x 35 x 15.4 mm.
+04_charging_cover.stl — 50 x 35 x 1.5 mm.
+
+STARTING SETTINGS
+PLA for the initial mechanical fit check.
+0.4 mm nozzle; 0.2 mm layer height; 3 walls; 20% infill.
+Use the filament manufacturer's temperatures and the printer's material profile.
+The files have been oriented and placed at Z=0.
+Housing: smooth outer roof on the bed, open cavity upward. Inspect strap-loop overhangs in the slicer.
+Sensor base and cover: flat on bed.
+Charging sleeve: top rim on bed, guide skirts upward. Enable removable supports in the cavity and inspect the USB opening and guide grooves. Remove supports carefully from the sliding surfaces.
+The operator should review the layer preview before printing and may choose another orientation for their machine.
+
+ASSEMBLY
+Attach the sensor base using four M2 screws. Pilot holes are 1.7 mm and base clearance holes 2.4 mm. Select screw length after measuring the printed base: target approximately 3–4 mm engagement, below the 6 mm pilot depth.
+Slide the sleeve onto the housing from its open end. Its closed end stop trails during insertion. The geometry was checked for collisions at 1 mm increments along this direction.
+Fit a fabric strap through the loops. The fabric strap is supplied separately.
+The pack cover is a loose fit-test plate. Hold with removable tape during the mockup. A production latch/cover retention system remains to be designed.
+Do not force tight printed rails; inspect tolerances and revise before fitting electronics.
+
+DESIGN STATUS
+This is an electronics-free fit mockup. Battery, PCB, coil and sensor dimensions must be measured before the final enclosure is printed.
+The charging sleeve was lengthened from the visual concept to 50 mm to clear the housing and end stop.
+The optical window and USB opening are provisional.
+Mesh checks establish closed printable surfaces, not a waterproof rating.
+Charging electronics, thermal performance and wrist-contact suitability are unverified. Perform charging tests on a bench fixture.
+Generate printer-specific G-code in the IITH printer's slicer using its exact machine profile.

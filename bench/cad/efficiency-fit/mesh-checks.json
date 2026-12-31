@@ -1,0 +1,56 @@
+{
+  "01_band_housing": {
+    "dimensions_mm": [
+      58.0,
+      31.0,
+      12.0
+    ],
+    "watertight": true,
+    "single_connected_part": true
+  },
+  "02_sensor_base": {
+    "dimensions_mm": [
+      46.0,
+      29.0,
+      2.0
+    ],
+    "watertight": true,
+    "single_connected_part": true
+  },
+  "03_charging_sleeve": {
+    "dimensions_mm": [
+      50.0,
+      35.0,
+      15.4
+    ],
+    "watertight": true,
+    "single_connected_part": true
+  },
+  "04_charging_cover": {
+    "dimensions_mm": [
+      50.0,
+      35.0,
+      1.5
+    ],
+    "watertight": true,
+    "single_connected_part": true
+  },
+  "05_sensor_base_curved": {
+    "dimensions_mm": [
+      46.0,
+      29.0,
+      2.0
+    ],
+    "watertight": true,
+    "single_connected_part": true
+  },
+  "06_optical_gasket_TPU": {
+    "dimensions_mm": [
+      18.0,
+      14.0,
+      1.0
+    ],
+    "watertight": true,
+    "single_connected_part": true
+  }
+}

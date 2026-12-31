@@ -1,0 +1,13 @@
+ESP32 BLE TX dBm,rail peak mA per datasheet,example loaded pack voltage V,estimated input mA at 90 pct conversion,pack continuous rating mA,screen
+20,340,3.2,389.6,120,Exceeds continuous rating
+20,340,3.7,336.9,120,Exceeds continuous rating
+20,340,4.2,296.8,120,Exceeds continuous rating
+9,190,3.2,217.7,120,Exceeds continuous rating
+9,190,3.7,188.3,120,Exceeds continuous rating
+9,190,4.2,165.9,120,Exceeds continuous rating
+0,170,3.2,194.8,120,Exceeds continuous rating
+0,170,3.7,168.5,120,Exceeds continuous rating
+0,170,4.2,148.4,120,Exceeds continuous rating
+-15,100,3.2,114.6,120,Below rating for this load alone
+-15,100,3.7,99.1,120,Below rating for this load alone
+-15,100,4.2,87.3,120,Below rating for this load alone

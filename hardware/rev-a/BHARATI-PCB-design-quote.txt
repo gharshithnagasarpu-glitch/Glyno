@@ -1,0 +1,59 @@
+BHARATI BAND | Wearable mainboard | Engineering quotation request
+Revision 0.1 | 23 November 2026 | Design and prototype quotation only
+
+Please quote schematic design, layout, fabrication, assembly and bench bring-up
+of a custom watch PCB built from commercially available chips. Please price
+engineering, bare boards, components, assembly, tooling and test separately.
+Propose a first-article quantity and a separate small-batch price in INR.
+
+Mechanical baseline
+The proposed housing is 50 x 34 x 15 mm. The provisional PCB envelope is
+40 x 22 x 0.8 mm. Four layers are proposed. Confirm contour, mounting, wrist
+window, gasket compression, charging rails and z-height with dimensioned CAD
+before layout release. Battery (22 x 20 x 4 mm) and receiver coil (23 mm
+diameter x 1 mm) are space studies only. Request final part drawings and
+clearances before selecting the stack or ordering cells.
+
+Mainboard electronics
+- ESP32-C3-MINI-1 BLE module, programming, reset, boot and current-test access.
+- MAX30102 wrist pulse optics, separate logic and LED supplies, compatible
+  I2C levels, optical gasket and alignment to the wrist-facing window.
+- BMI270 six-axis motion sensing with wake interrupt; skin and internal
+  temperature sensing using separately addressed TMP117 devices.
+- Contact-pressure divider and ADC input; quote optional BMP390 separately.
+- Protected single-cell battery, matched inductive receiver, temperature-
+  supervised power-path charger, fuel gauge and regulated controller rail.
+  Select cell, receiver, charger and charge current together. Charger pack
+  transmitter and its electronics are a separate assembly.
+- Event button, motor driver and haptic motor interface.
+- Provide rail budget for radio, LED and motor peaks and expected average
+  draw for agreed operating modes. Review antenna keepout, charging heat,
+  optical crosstalk and service access within the assembled enclosure.
+
+Scope boundary
+Baseline optics are for pulse experiments. The Raman glucose research setup
+is a separate laboratory fixture. Blood glucose, HbA1c and blood nutrient
+outputs are outside the mainboard acceptance criteria. Any experimental
+carotenoid optical module should receive a separate design quote after the
+measurement site, illuminator and reference method are agreed.
+
+Required deliverables for fabrication release
+1. Editable schematic and PCB CAD, STEP assembly and dimensioned interface
+   drawing. Record exact component order codes and approved substitutions.
+2. Stack-up, Gerber copper/mask/legend/paste/outline, plated and non-plated
+   drills as applicable, fabrication notes and IPC-D-356 electrical netlist.
+3. Assembly BOM, placement coordinates, side and rotation convention, polarity
+   drawings, stencil data and test-point map.
+4. ERC and DRC reports, reviewed exceptions, enclosure interference check,
+   supplier DFM report and independent CAM-to-netlist comparison.
+5. First-article test record: current-limited rail bring-up, programming, BLE,
+   sensor enumeration and data, charging fault response, temperatures, motor
+   interference, optical leakage and measured sleep/active current.
+Obtain customer sign-off on mechanical interfaces and design review before
+releasing fabrication. Quote a first-article review before batch assembly.
+
+Additional sensor quotation lines
+1. Reuse the MAX30102 for still-wrist red/infrared spot checks. Quote optical characterization and reference comparison separately from component cost.
+2. Itemize MAX30001 ECG, protected inputs, electrode set, outer touch contact, electrical review, enclosure changes and simulator test.
+3. Itemize AD5940 skin conductance, two underside electrodes, protection, assembly and calibration with known resistances.
+Provide incremental prototype pricing, board area and average/peak current per channel. Keep the two electrode options separate from the approved INR 43,500 project cap. See PCB-DESIGN.md for acceptance criteria.

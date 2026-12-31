@@ -1,0 +1,35 @@
+{
+  "PCB outline": {
+    "housing_intersection_mm3": 0.0
+  },
+  "ESP32-C3-MINI-1 maximum envelope": {
+    "housing_intersection_mm3": 0.0
+  },
+  "Upper-side power and motion component envelope": {
+    "housing_intersection_mm3": 0.0
+  },
+  "Protected battery body maximum": {
+    "housing_intersection_mm3": 0.0
+  },
+  "RX coil maximum": {
+    "housing_intersection_mm3": 0.0
+  },
+  "Backing and mount allowance": {
+    "housing_intersection_mm3": 0.0
+  },
+  "Recessed optical package and daughterboard": {
+    "housing_intersection_mm3": 0.0
+  },
+  "Coil lead corridor allowance": {
+    "housing_intersection_mm3": 0.0
+  },
+  "Battery lead turn allowance": {
+    "housing_intersection_mm3": 0.0
+  },
+  "Optical flex corridor allowance": {
+    "housing_intersection_mm3": 0.0
+  },
+  "Optical flex rise allowance": {
+    "housing_intersection_mm3": 0.0
+  }
+}

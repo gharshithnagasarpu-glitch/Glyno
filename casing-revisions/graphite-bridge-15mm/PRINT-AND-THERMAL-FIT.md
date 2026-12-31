@@ -1,0 +1,53 @@
+# BHARATI 15 mm graphite cooling fit set
+
+## Print order
+
+Order one band shell, one band base, one magnetic puck body and one puck lid. Import the STLs at 100% scale in millimetres. The optional thermal-bridge-fit-gauge.stl is an inert fit piece. Print it with the rest if you want to check the guide clearance before machining a bridge. Use this set for an unpowered fit test.
+
+The band body is 50 × 31 × 15 mm and reaches 16.6 mm at the magnetic locating pads. The internal shell has two guide arms under the graphite landing. The magnetic puck, strap lugs and previous base are carried forward. The exterior render shows the retained form. Open casing-draft.scad and select the closed or exploded view to see the thermal stack.
+
+## Thermal stack from the PCB to the shell
+
+Z is measured from the outside of the wrist-side base. The proposed hot package is centred at X = −13.5 mm and Y = −5.5 mm. Its top is assumed to be at Z = 5.00 mm. Confirm the component position and installed height before machining the bridge.
+
+| Layer | Size or installed allowance |
+| --- | --- |
+| Hot component placeholder | 4 × 4 × 1.2 mm. Reserve 7 × 7 mm centred here on the top side of the main PCB for the component and bridge path. |
+| Lower electrically insulating, thermally conductive pad | 0.45 mm installed thickness |
+| Aluminium bridge with electrically insulating side jacket | 5 × 5 × 7.65 mm metal core at the assumed package height. Maximum jacketed width 5.4 × 5.4 mm. The printed guide opening is 6 mm. |
+| Upper electrically insulating, thermally conductive pad | 0.45 mm installed thickness |
+| Encapsulated graphite laminate against the inner roof | 11 × 7 × 0.07 mm Panasonic EYG-S091207 sheet with both faces and all edges insulated. Allow at most 12 × 8 × 0.25 mm for the finished laminate and roof bond. |
+
+The nominal bridge height is the measured roof-to-package distance minus the installed thicknesses of both dielectric pads and the bonded laminate. Use the finished enclosure, PCB and materials to determine the real height. Pad compression, case tolerances and load on the package must be checked together. The guide arms locate the insulated bridge laterally. Specify mechanical capture and controlled pad preload before using a metal insert. Use a dielectric jacket on the sides and continuous dielectric pads over both metal faces. The balance of the circuit and cell should clear the bridge zone.
+
+## Closed assembly fit
+
+Dimensions below are CAD allowances for the prototype. The body is 15 mm high and the external magnetic pads bring the local height to 16.6 mm.
+
+The OpenSCAD `verify` view found no solid overlap between the modeled hardware and band, the base and shell, the band and puck, the puck and lid, or the transmitter coil and puck. The flat surfaces returned by the check are the intended seating faces.
+
+| Item | Nominal fit and what to measure |
+| --- | --- |
+| Main PCB | 40 × 22 × 0.8 mm on four supports. Top-side components have a 2.60 mm installed height allowance. The proposed ESP32-C3-MINI-1 can reach 2.55 mm before assembly, leaving 0.05 mm for solder standoff and tolerance within that allowance. Confirm with the PCB assembler and check the antenna keepout against the cell, graphite and keepers. |
+| Optical sensor | Bare MAX30102 package fits below the main PCB at the window. The CAD leaves 0.25 mm between the nominal package face and the inner base plane. Check the assembled optical window, light barrier, seal and solder standoff together. |
+| Protected battery | The 24 × 20 × 4.4 mm allowance fits between Z = 7.2 and 11.6 mm. It leaves 0.80 mm above the PCB component envelope and 1.00 mm below the receiver envelope. The DNK drawing already uses the full 20 mm reserved width. Confirm the finished protected pack, its leads and strain relief, thermistor, retention and the supplier’s required cell clearance. |
+| Protection hardware | The reserved 10 × 8 × 2.5 mm bay is next to the cell. The cutoff circuit, its connections and routing still need the final PCB layout. |
+| Receiver coil | The bare TDK coil body fits within the Ø21.2 × 1.2 mm allowance. The drawing gives a 20.5 mm maximum diameter and 0.63 mm maximum thickness. Check the fitted adhesive and insulation and route the two leads in the available space. |
+| Graphite and bridge | Use the stack dimensions above. The 6 mm guide gives the 5.4 mm jacket 0.30 mm nominal clearance per side across the opening. Confirm contact at both pads with the case fully seated and verify that the board or package does not flex. |
+| Charging puck | The case seats on the band, the lid seats on the puck, and the Ø20.5 × 2.8 mm transmitter envelope clears the print solids. The dimensions of the actual USB-C connector, controller PCB, coil leads and captive magnets and keepers still need checking. |
+
+The CAD includes the bare optical package and volume for protection hardware. The later wrist-temperature sensor, pressure sensing and electrode hardware in the PCB plan still need package and mounting dimensions if included in this build. The explosion does not represent those parts.
+
+For the first print, close the band around an inert PCB and cell mockup and check that the seam seats without force. Dry-fit the actual strap and spring bars, optical stack, protected pack and coil leads before machining the bridge to the measured gap. Verify that both leads and the cell stay free of pressure with the lid closed.
+
+Use the graphite as a heat spreader for the outward-facing shell. Bench-test temperatures at the hot component, cell, outer shell and wrist-contact surface with the assembled puck in place. Check electrical insulation, pad contact, retention, and wireless coupling with the graphite and bridge installed before powered wear.
+
+[Panasonic EYG-S091207 specifications](https://industrial.panasonic.com/ww/products/pt/pgs/models/EYGS091207)  
+[ARCTIC TP-3 dielectric pad specifications](https://www.arctic.de/media/3c/92/75/1664269110/Spec_Sheet_TP-3_EN.pdf)  
+[ESP32-C3-MINI-1 mechanical drawing](https://documentation.espressif.com/esp32-c3-mini-1_datasheet_en.pdf)  
+[MAX30102 package drawing](https://www.analog.com/media/en/technical-documentation/data-sheets/max30102.pdf)  
+[DNK 402020 battery drawing](https://www.fpbattery.com/wp-content/uploads/2024/05/fpbattery-402020-3.7V-120mAh-Lithium-Polymer-Battery-Specification.pdf)  
+[TDK receiver drawing](https://www.y-ic.kr/datasheet/86/WR202020-18M8-G.pdf)  
+[Würth transmitter drawing](https://www.we-online.com/components/products/datasheet/760308101105.pdf)  
+[Henkel electrically insulating thermal pad example](https://next.henkel-adhesives.com/in/en/products/thermal-management-materials/central-pdp.html/bergquist-gap-pad-tgp-1500/112217IB.html)  
+[IEC wrist-contact temperature measurement method](https://webstore.iec.ch/en/publication/62634)

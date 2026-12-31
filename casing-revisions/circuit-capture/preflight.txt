@@ -1,0 +1,5 @@
+band: no footprint records in the PCB.
+band: no segment records in the PCB.
+puck: no footprint records in the PCB.
+puck: no segment records in the PCB.
+Neither placement-only PCB was exported. Complete the board layouts before running fabrication verification.

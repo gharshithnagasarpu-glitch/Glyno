@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BHARATI · Band bench</title>
+<link rel="stylesheet" href="../styles.css">
+<style>
+main { max-width: 850px; }
+.bench { display:grid; gap:18px; }
+.bench .sensor-card { min-height:110px; }
+.bench .reading { display:block; margin-top:12px; font-size:clamp(19px,3vw,34px); }
+button:disabled { opacity:.55; cursor:default; transform:none; }
+dialog { width:min(420px, calc(100% - 24px)); max-height:calc(100% - 24px); border:0; border-radius:24px; padding:24px; color:inherit; }
+dialog::backdrop { background:#18213e88; }
+.pair-actions { display:flex; gap:8px; flex-wrap:wrap; }
+@media(max-width:600px) { dialog { margin:auto auto 12px; } }
+</style>
+</head>
+<body>
+<main>
+<div class="page-heading"><div><p class="eyebrow">BHARATI</p><h1>Band bench</h1><p>Check the data link before connecting sensors.</p></div></div>
+<section class="bench card" aria-label="Telemetry">
+<div class="controls">
+<button class="button primary" id="mock">Run local simulator</button>
+<button class="button violet" id="pair" type="button">Quick Pair</button>
+<button class="button subtle" id="disconnect" disabled>End session</button>
+</div>
+<div><strong id="source">No active source</strong><p id="status" role="status"></p></div>
+<div class="sensor-grid">
+<div class="card sensor-card pink"><h2>Pulse</h2><output class="reading" aria-live="off" id="pulse">—</output></div>
+<div class="card sensor-card mint"><h2>Steps</h2><output class="reading" aria-live="off" id="steps">—</output></div>
+<div class="card sensor-card lavender"><h2>Wrist motion</h2><output class="reading" aria-live="off" id="motion">—</output></div>
+<div class="card sensor-card blue"><h2>Acceleration</h2><output class="reading" aria-live="off" id="acceleration">—</output></div>
+<div class="card sensor-card peach"><h2>Wrist temperature</h2><output class="reading" aria-live="off" id="wrist">—</output></div>
+<div class="card sensor-card mint"><h2>Band battery</h2><output class="reading" aria-live="off" id="battery">—</output><p id="battery-status" class="battery-status">Waiting for band</p></div>
+<div class="card sensor-card blue"><h2>Air pressure</h2><output class="reading" aria-live="off" id="pressure">—</output></div>
+</div>
+<p class="caption">Band uptime <span id="uptime">—</span></p>
+<div class="controls">
+<button class="button subtle" id="record" type="button" aria-pressed="false">Start recording</button>
+<button class="button subtle" id="export" type="button" disabled>Download CSV</button>
+</div>
+<p id="record-status" class="caption">Record up to 3,600 samples in this tab, then download a CSV.</p>
+</section>
+<p><a href="../index.html">Return to the dashboard</a></p>
+<dialog id="pair-dialog" aria-labelledby="pair-title">
+<p class="eyebrow">QUICK PAIR</p>
+<h2 id="pair-title">BHARATI Band</h2>
+<p id="pair-help">Turn on your band and keep it nearby, or try a simulated connection.</p>
+<div class="pair-actions">
+<button class="button primary" id="connect" type="button" disabled>Find Bluetooth band</button>
+<button class="button violet" id="pair-demo" type="button">Try demo</button>
+<form method="dialog"><button class="button subtle">Cancel</button></form>
+</div>
+</dialog>
+</main>
+<script src="telemetry.js"></script>
+</body>
+</html>

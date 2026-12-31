@@ -1,0 +1,9 @@
+ID,Owner,Build,Setup,Expected,Observed,Status,Evidence
+SW01,Firmware,telemetry.js SHA-256 24f27b13c7ff2846d58c450c172170f412f11604b84d20d6ffa78add9d97c898,Node harness running existing bench handlers and controlled clock,UTC and source and simulated marker in CSV,13 rows with 14 fields each and still/moving states,Pass,evidence/simulator-session.csv
+SW02,Firmware,Same as SW01,Simulator disconnect and restart,Values clear and restart begins still,Pulse clears and source resets and restart begins still,Pass,
+FW01,Firmware,,ESP32 USB and serial at 115200,Simulated startup and consistent packet summaries,,Pending hardware,
+FW02,Firmware,,MPU6050 alone on USB,Still and moving states reproducible,,Pending hardware,
+FW03,Firmware,,MAX30102 USB logging,RAW_IR trace captured and contact removal clears stale bpm,,Pending hardware,
+FW04,Firmware,,Authorized simulated BLE session,Serial matches UI and disconnect clears live data,,Pending hardware,
+ME01,Enclosure,,Unpowered printed fit mockup,Strap and sensor window align and connector remains accessible,,Pending printer access,
+RA01,Raman,,Faculty-lab reference instrument,Reference feasibility documented with blanks and repeat runs,,Pending lab access,

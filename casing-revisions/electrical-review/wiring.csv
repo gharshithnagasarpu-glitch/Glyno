@@ -1,0 +1,21 @@
+net,source,destination,route,status
+COIL_AC1/AC2,J2 TDK receiver,U8 AC1/AC2,Close pair in positive-Y corridor then local tuning loop,Pair tuning and capacitors require bench validation
+WIRELESS_5V,U8 OUT,U7 IN,Short local power run,TI reference based
+PACK_P+,J1 protected pack,U7 BAT and U12 CELL,Route left of pouch with strain relief,Confirm pack protection and maximum current
+PACK_P-,J1 protected pack,Reference plane GND,Keep high current returns out of optical region,Check loaded ground drop
+CELL_THERM,U14 cell thermistor,U7 TS/MR,Along cell lead routing with dedicated return,Confirm compatible NTC curve and thresholds
+SYS,U7 SYS,U9 VIN,Power fanout and local decoupling,Verify peak loads
+3V3,U9 VOUT,U1 U3 U4 U5 U6 U10 U11 U13 and pull-ups,Use internal power layer and local bypass,Verify transient droop
+I2C_SDA/SCL,U1 pads 19 and 16 (P0.26 and P0.27),U3 U4 U5 U6 U7 U11 U12,Keep optical branch level shifted,Confirm pull-ups and all addresses
+PPG_SDA/SCL,U11 low side,U2 SDA and SCL,Short bottom-side branch,1.8 V
+PPG_1V8,U10 OUT,U2 VDD and U11 low-side supply,Keep local decoupling,Check startup order
+PPG_LED_3V3,U13 VOUT,U2 VLED+,Separate from analog ground return,Validate minimum voltage at LED pulse
+PPG_LED_ENABLE,U1 pad 22 (P0.06),U13 ON,Default off at reset,Check pull-down and timing
+BUTTON_N,SW1,U1 pad 24 (P0.08),Keep near board edge plus ground return,Active low
+FORCE_ADC,J5 1.8 V force divider,U1 pad 20 (P0.04/AIN2),Quiet node with RC and excitation reference,Calibrate in enclosure
+MOTOR_OUT+/-,U6 differential output,J3 M1,Close short pair with strain relief,Verify rated motor voltage
+W_TEMP,J4 flex pads,U4 TMP117 power ground I2C,Thermally isolated tail with slack,Verify strain and contact calibration
+SWDIO,U1 pad 51,J6 service pads,Keep short and accessible,Connect target voltage sense and ground
+SWDCLK,U1 pad 53,J6 service pads,Keep short and accessible,Provide reset at J6
+RESET_N,U1 pad 40 (P0.18),J6 service pads,Reserve reset,Confirm reset enabled in UICR
+RF_COAX,U1 RF connector,ANT1 at positive-X wall,Positive-Y perimeter with antenna cable bend-radius checks,Pack cable slack and verify antenna performance

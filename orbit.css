@@ -1,0 +1,101 @@
+/* Instrument-panel direction inspired by the supplied orbital interface. */
+:root { color-scheme: dark; --ink:#eef2ef; --muted:#a0aaa5; --line:#343c37; --canvas:#080a09; --purple:#b9f6cf; }
+body { background:#080a09; }
+.topbar { max-width:none; width:100%; margin:0; top:0; border-radius:0; border:0; border-bottom:1px solid #343c37; background:#080a09e8; padding:18px 4vw; box-shadow:none; }
+.brand-mark { background:#c8f9d5; }
+.brand small, nav a { color:#a6b3aa; }
+nav a:hover, nav a.is-active { color:#ecfff0; }
+.nav-indicator { background:#ffffff0d; border-color:#ffffff30; box-shadow:none; border-radius:3px; }
+.mode { color:#c8f9d5; background:transparent; border-color:#46554a; border-radius:3px; }
+main { max-width:1600px; padding:0 4vw; }
+.band-hero { min-height:740px; height:calc(100svh - 90px); max-height:1000px; border:0; border-bottom:1px solid #343c37; border-radius:0; background:radial-gradient(ellipse at 65% 45%,#24392d66,transparent 52%),repeating-linear-gradient(0deg,transparent 0 79px,#ffffff06 79px 80px),repeating-linear-gradient(90deg,transparent 0 79px,#ffffff06 79px 80px); box-shadow:none; padding:70px 0; grid-template-columns:1fr 1.1fr; overflow:hidden; }
+.hero-copy { align-self:center; }
+.hero-copy .eyebrow { color:#a8b7ad; font-family:monospace; letter-spacing:.12em; }
+.hero-copy h1 { font-size:clamp(62px,7vw,112px); font-weight:450; line-height:.94; letter-spacing:-.075em; text-transform:uppercase; }
+.hero-copy h1 em { font-family:inherit; font-style:normal; color:#c8f9d5; letter-spacing:inherit; }
+.hero-copy > p:not(.eyebrow) { color:#a6b3aa; max-width:340px; font-size:13px; }
+.hero-actions { margin-top:34px; }
+.button { border-radius:3px; }
+.primary { background:#c8f9d5; color:#101b14; box-shadow:none; }
+.primary:hover { background:#e0ffe7; }
+.hero-secondary { background:#ffffff08; color:#e7efe9; border-color:#56685a; }
+.band-stage { height:520px; }
+.band-product { filter:drop-shadow(0 25px 35px #000a); }
+.product-halo { width:390px; height:390px; background:transparent; border:1px solid #a1ceb34d; box-shadow:0 0 0 45px #c0edce07,0 0 0 90px #c0edce04; }
+.product-halo::before,.product-halo::after { content:''; position:absolute; inset:-60px; border:1px dashed #9cc8ad48; border-radius:50%; }
+.product-halo::after { inset:-25px; border-style:solid; border-color:transparent #c8f9d5 transparent transparent; }
+.product-caption { color:#c1d3c7; font-family:monospace; text-transform:uppercase; font-size:10px; bottom:0; }
+.product-caption span+span { color:#88978d; }
+.overview-heading { margin:70px 0 26px; }
+.overview-heading h2 { font-size:clamp(30px,4vw,54px); text-transform:uppercase; letter-spacing:-.055em; }
+.eyebrow,.small-label,.field-label,.caption,.unit,.chart-labels,.section-heading p { color:#a2afa7; }
+.card,.activity-card,.pulse-card,.sensor-card.lavender,.sensor-card.peach,.sensor-card.blue,.sensor-card.pink,.breathing-card { background:#101511; border:1px solid #344138; border-radius:4px; box-shadow:none; }
+.card::after { background:radial-gradient(350px circle at var(--sheen-x,40%) var(--sheen-y,0%),#b9ffce22,transparent 65%); }
+.reading { font-weight:400; letter-spacing:-.06em; }
+.progress-ring { background:conic-gradient(#c8f9d5 var(--progress),#29392e 0); }
+.progress-ring>div { background:#101511; }
+input,select { background:#172019; color:#e8f3eb; border-color:#46564b; border-radius:3px; }
+.sample-pill,.subtle,.ghost,.violet { background:#202d24; color:#d8eddf; border-color:#46564b; }
+.violet[aria-pressed="true"] { background:#c8f9d5; color:#101b14; }
+.breathing-copy h2,.breathing-copy p { color:#d7e9dd; }
+.simulation-bar { border-color:#344138; }
+.a1c-card,.a1c-stat,.a1c-notice { background:#172019; color:#d8e8dd; }
+footer { border-top:1px solid #344138; margin-top:60px; }
+@keyframes orbital-turn { to { rotate:360deg; } }
+@media(prefers-reduced-motion:no-preference) { .product-halo::before { animation:orbital-turn 48s linear infinite; } .product-halo::after { animation:orbital-turn 18s linear infinite reverse; } .motion-paused .product-halo::before,.motion-paused .product-halo::after { animation-play-state:paused; } }
+@media(max-width:900px) { .band-hero { min-height:650px; } .band-stage { height:380px; } .product-halo { width:260px;height:260px; } }
+@media(max-width:740px) { .topbar { width:100%;margin:0;top:0;padding:12px 16px;border-radius:0; } main { padding:0 18px; } .band-hero { height:auto; min-height:760px; grid-template-columns:1fr; padding:44px 0 24px;gap:25px; } .hero-copy h1 { font-size:clamp(58px,13vw,88px); } .band-stage { height:310px; } .product-halo { width:230px;height:230px; } .overview-heading { margin-top:44px; } }
+/* Spectrum accents on a neutral, high-contrast instrument canvas. */
+:root { --ink:#f0f2fa; --muted:#acb3c6; --line:#34394c; --canvas:#090b11; --purple:#bab0ff; }
+body { background:#090b11; }
+.topbar { background:#090b11ed; border-bottom-color:#33394b; }
+.band-hero { background:radial-gradient(ellipse at 76% 48%,#657de32b,transparent 48%),radial-gradient(ellipse at 5% 90%,#ec795615,transparent 40%),repeating-linear-gradient(0deg,transparent 0 79px,#ffffff06 79px 80px),repeating-linear-gradient(90deg,transparent 0 79px,#ffffff06 79px 80px); }
+.hero-copy h1 em { color:#b5caff; }
+.hero-copy .eyebrow,.hero-copy > p:not(.eyebrow),.product-caption { color:#b8bfd2; }
+.product-caption span+span { color:#9ca6bd; }
+.brand-mark { background:#d2ddff; }
+.brand-mark span { color:#5a62af; }
+.primary { background:#ffc1a4; color:#28180f; }
+.primary:hover { background:#ffdac5; }
+.hero-secondary { border-color:#65708b; color:#e4eaff; }
+.product-halo { border-color:#adc4ff66; box-shadow:0 0 0 45px #91aeff08,0 0 0 90px #beaaff05; }
+.product-halo::before { border-color:#a9a0ff66; }
+.product-halo::after { border-color:transparent #ffbd9c transparent transparent; }
+.card { background:#121620; border-color:#333b4e; }
+.activity-card { background:linear-gradient(135deg,#1d291e,#131a19); border-color:#4d6140; }
+.progress-ring { background:conic-gradient(#d5ed95 var(--progress),#35432b 0); }
+.progress-ring>div { background:#19221b; }
+.pulse-card { background:linear-gradient(135deg,#291b24,#17151e); border-color:#65404d; }
+.heart-icon,.pulse-card .reading { color:#ffb3bf; }
+.sensor-card.lavender { background:#211d34; border-color:#50466b; }
+.sensor-card.peach { background:#2b211b; border-color:#66503d; }
+.sensor-card.blue { background:#18263a; border-color:#3f5878; }
+.sensor-card.pink { background:#2e1d2b; border-color:#66415d; }
+.sensor-card.lavender .reading { color:#c9b9ff; }
+.sensor-card.peach .reading { color:#ffca92; }
+.sensor-card.blue .reading { color:#a8d1ff; }
+.sensor-card.pink .reading { color:#f8b8df; }
+.breathing-card { background:linear-gradient(120deg,#24203b,#182638); border-color:#534b74; }
+.breathing-copy h2,.breathing-copy p,#breathing-status { color:#d4cef3; }
+.breathing-orb { background:radial-gradient(circle at 30% 25%,#ede9ff,#a99be6 60%,#5b6fc2); border-color:#c4b9ff; box-shadow:inset 3px 5px 12px #fff6,0 0 0 15px #bca9ff12; }
+.breathing-orb span { background:#c5b5ee; }
+input,select,.lab-field select,.a1c-form input { background:#10141e; color:#edf0fa; border-color:#59627b; }
+.sample-pill,.subtle,.ghost,.violet { background:#273047; color:#e1e8ff; }
+.violet[aria-pressed="true"] { background:#c9bdff; color:#211b35; }
+.a1c-estimate { background:linear-gradient(125deg,#29213d,#1c2940); }
+.a1c-lab { background:#1b2c2b; }
+.a1c-value>span,.a1c-estimate .caption,.a1c-form label { color:#c4cce0; }
+.a1c-metrics>div { background:#282239; }
+.a1c-metrics>div:nth-child(2) { background:#1e302b; }
+.a1c-metrics>div:nth-child(3) { background:#33271f; }
+.a1c-metrics>div:nth-child(4) { background:#1c2b40; }
+.a1c-metrics span,.a1c-metrics small,.a1c-day { color:#bdc6d9; }
+.a1c-bar-track { background:#24283b; }
+.lab-controls,thead th { background:#202638; color:#d2d9eb; }
+tbody tr:nth-child(3),tbody tr:nth-child(4) { background:#1d2132; }
+#scan { color:#bfc6df; }
+#interpretation { background:#20302b; color:#c0e7d4; }
+.caption,.unit,.field-label,.small-label,.chart-labels { color:#b5bfd2; }
+.mode { color:#d5ed95; border-color:#505e3d; }
+.status-dot { background:#d5ed95; }
+:focus-visible { outline-color:#ffca92; }

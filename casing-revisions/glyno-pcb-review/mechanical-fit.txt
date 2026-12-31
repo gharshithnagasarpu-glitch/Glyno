@@ -1,0 +1,8 @@
+Latest case basis: glyno-internal-keepers. Units are mm.
+
+Band Edge.Cuts: 40.00 × 22.00 × 0.80.
+Puck Edge.Cuts: 19.60 × 16.60 × 0.80 with a 4.98 × 9.10 notch.
+Both LED centres and relocated resistor centres agree between the KiCad draft and CAD.
+OpenSCAD assembly intersection check: the 1 mm³ witness was the only positive-volume solid.
+The fit model uses nominal electrical and connector envelopes. The exact connector solder
+lands and shell slots fail PCB edge clearance, so this check does not close the USB-C fit.

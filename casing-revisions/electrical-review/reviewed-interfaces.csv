@@ -1,0 +1,19 @@
+ref,package_pin,signal,net,design_note
+U1,19,P0.26,I2C_SDA,Raytac digital I/O
+U1,16,P0.27,I2C_SCL,Raytac digital I/O
+U1,20,P0.04/AIN2,FORCE_ADC,Use 1.8 V excitation and validated divider/filter and SAADC range
+U1,22,P0.06,PPG_LED_ENABLE,Hardware default off
+U1,24,P0.08,BUTTON_N,Pull up and debounce
+U1,28,VDD,3V3,Normal-voltage mode
+U1,30,VDDH,3V3,Normal-voltage mode ties VDDH and VDD
+U1,40,P0.18,RESET_N,Reserve at SWD fixture and configure reset assignment
+U1,51,SWDIO,SWDIO,Service fixture
+U1,53,SWDCLK,SWDCLK,Service fixture
+U7,A1,INT_N,CHARGER_ALERT_N,Open drain with local pull-up when fitted
+U7,A2,IN,WIRELESS_5V,Input bypass at the pin
+U7,B1,SCL,I2C_SCL,Review effective bus pull-up
+U7,B2,SYS,SYS,Local bypass and converter input
+U7,C1,SDA,I2C_SDA,Review effective bus pull-up
+U7,C2,BAT,PACK_P+,Protected cell connection with local bypass
+U7,D1,TS/MR,CELL_THERM,Validate NTC curve and TS/MR behavior on startup and under fault
+U7,D2,GND,GND,Short return and plane

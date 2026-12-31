@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f9fd">
+<title>BHARATI · Your daily overview</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="glass.css">
+  <link rel="stylesheet" href="orbit.css">
+<link rel="stylesheet" href="story.css">
+<link rel="stylesheet" href="product.css?v=macro1">
+</head>
+<body>
+<a class="skip-link" href="#activity">Skip to dashboard</a>
+<header class="topbar">
+  <a class="brand" href="#overview" aria-label="BHARATI home"><span class="brand-mark" aria-hidden="true">b<span>•</span></span><span>BHARATI<small>Band companion</small></span></a>
+  <nav aria-label="Dashboard sections">
+    <a href="#overview" class="is-active" aria-current="location">Overview</a>
+    <a href="#highlights">Highlights</a>
+    <a href="#product-story">Inside the band</a>
+    <a href="#activity">Dashboard</a>
+  </nav>
+  <span class="mode"><span class="status-dot"></span>Simulation</span>
+</header>
+<main id="main">
+  <section id="overview" class="band-hero" aria-labelledby="welcome-title">
+    <div class="hero-copy"><p class="eyebrow">BHARATI Band</p><h1 id="welcome-title">Keep your rhythm.</h1><p class="hero-description">A screenless research band for tracking pulse and movement. Explore the hardware, then try the simulated dashboard.</p><div class="hero-actions"><a class="button primary" href="#product-story">Explore the band</a><a class="button hero-secondary" href="#activity">Try the demo</a></div><p class="hero-status"><span class="status-dot"></span><span id="session-status">Simulation running</span> · Concept imagery</p></div>
+    <button id="motion-control" class="motion-control" aria-pressed="false">Pause band motion</button>
+    <div class="band-stage"><img class="band-product" src="assets/bharati-trackside.jpg" width="1672" height="941" alt="BHARATI concept on an athlete’s wrist, with a sage metal charging cap and charcoal woven strap" fetchpriority="high"></div>
+  </section>
+  <section class="product-highlights" id="highlights" aria-labelledby="highlights-title"><div class="highlights-heading"><h2 id="highlights-title">Designed for the wrist.</h2><div class="gallery-controls"><button aria-label="Previous highlight" id="highlight-prev">←</button><button aria-label="Next highlight" id="highlight-next">→</button></div></div><div class="highlight-track" tabindex="0" aria-label="Band highlights. Scroll horizontally for more.">
+    <article class="highlight-card"><img src="assets/graphite-band.webp" alt="Charcoal woven BHARATI band concept" loading="lazy" width="637" height="870"><div><p>SCREENLESS DESIGN</p><h3>Graphite housing.<br>Screenless profile.</h3><a href="#product-story">Explore the design ↗</a></div></article>
+    <article class="highlight-card wrist-highlight"><img src="assets/graphite-wrist.webp" alt="BHARATI concept on the wrist" loading="lazy" width="1440" height="810"><div><p>WOVEN FOR EVERYDAY</p><h3>The charcoal<br>woven loop.</h3><a href="#wear-it">See it on the wrist ↗</a></div></article>
+    <article class="highlight-card connection-highlight"><img src="assets/graphite-pack.webp" alt="Detachable sage charging sleeve" loading="lazy"><div><p>SLIDE-ON CHARGER</p><h3>Power at<br>the wrist.</h3><a href="#product-story">See the assembly</a></div></article>
+  </div></section>
+  <section id="product-story" class="product-story" aria-label="Explore the band layer by layer">
+    <div class="assembly-stage">
+      <div class="assembly-intro"><h2>Inside the band.</h2><p>Scroll to explore the band and its seven layers.</p></div>
+      <div class="assembly-view" aria-hidden="true"><img class="assembly-complete" src="assets/graphite-band.webp" alt="">
+        <img class="assembly-layer" src="assets/teardown/charger.webp" alt="">
+        <img class="assembly-layer" src="assets/teardown/housing.webp" alt="">
+        <img class="assembly-layer" src="assets/teardown/battery.webp" alt="">
+        <img class="assembly-layer" src="assets/teardown/mainboard.webp" alt="">
+        <img class="assembly-layer" src="assets/teardown/optics.webp" alt="">
+        <img class="assembly-layer" src="assets/teardown/backplate.webp" alt="">
+        <img class="assembly-layer" src="assets/teardown/strap-end-links.webp" alt="">
+      </div>
+      <div class="assembly-notes">
+        <article><small>BHARATI · DESIGN CONCEPT</small><h3>The complete band</h3><p>A graphite housing sits on a charcoal woven loop. Follow the layers from the removable charger to the wrist.</p></article>
+        <article><img src="assets/teardown/charger.webp" alt=""><small>01 / 07</small><h3>Slide-on charging pack</h3><p>The sage sleeve slides along the side rails. Its USB-C port is part of the proposed on-wrist charging system.</p></article>
+        <article><img src="assets/teardown/housing.webp" alt=""><small>02 / 07</small><h3>Graphite housing</h3><p>The screenless cap lifts away to reveal the electronics beneath. Its raised side rails guide the charging pack.</p></article>
+        <article><img src="assets/teardown/battery.webp" alt=""><small>03 / 07</small><h3>Rechargeable cell</h3><p>A thin lithium-polymer pouch sits beneath the cap. Its two insulated leads supply power to the board.</p></article>
+        <article><img src="assets/teardown/mainboard.webp" alt=""><small>04 / 07</small><h3>Controller board</h3><p>The controller collects sensor samples and sends them to a compatible device over Bluetooth Low Energy.</p></article>
+        <article><img src="assets/teardown/optics.webp" alt=""><small>05 / 07</small><h3>Optical sensor</h3><p>An emitter points toward the skin. A detector samples the light that returns through the window for pulse and experimental stationary oxygen spot checks.</p></article>
+        <article><img src="assets/teardown/backplate.webp" alt=""><small>06 / 07</small><h3>Skin-side base</h3><p>The curved underside positions the optical window at the wrist. A gasket around the opening helps limit stray light.</p></article>
+        <article><img src="assets/teardown/strap-end-links.webp" alt=""><small>07 / 07</small><h3>Adjustable woven strap</h3><p>Two proposed spring-bar end links attach the woven strap to opposite ends of the housing. The slider adjusts the fit and the optical window rests against the wrist.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="wrist-scene" id="wear-it"><img src="assets/graphite-wrist.webp" alt="Concept image of a wrist wearing the graphite BHARATI band" loading="lazy" width="1440" height="810"><div><p class="eyebrow">WITH YOU, THROUGH YOUR DAY</p><h2>Less on your wrist.<br>More in your world.</h2><p>Soft woven texture. A quiet, screenless profile.<br>A companion for movement and everyday habits.</p><small>AI-generated product concept</small></div></section>
+  <section class="pair-section"><div><p class="eyebrow">A LITTLE CONNECTION</p><h2>Bring your band<br>into the picture.</h2><p>Discover the pairing experience or connect compatible prototype hardware.</p></div><button class="button primary" data-open-pair>Pair your band ↗</button><a href="#activity">Explore the dashboard ↓</a></section>
+  <dialog id="connection-dialog" aria-labelledby="connection-title"><button class="pair-close" aria-label="Close pairing">×</button><div class="pair-art"><div class="pair-orbit"></div><img src="assets/graphite-band.webp" alt="BHARATI band" width="637" height="870"><span class="pair-check" aria-hidden="true">✓</span></div><p class="eyebrow">BHARATI CONNECTION</p><h2 id="connection-title">Your next connection.</h2><p id="connection-status" role="status">Choose a real band or preview the animation.</p><div class="pair-actions"><button class="button primary" id="connect-real">Connect with Bluetooth</button><button class="button subtle" id="connect-demo">Preview pairing animation</button><button class="button ghost" id="disconnect-real" hidden>Disconnect band</button></div><p class="pair-footnote">Activity data is simulated. When paired, the battery card uses band telemetry. Open the <a href="bench/index.html">sensor bench</a> to inspect prototype telemetry.</p></dialog>
+  <div class="overview-heading"><div><p class="eyebrow">TODAY, AT A GLANCE</p><h2>Your daily overview</h2></div><span class="small-label">ACTIVITY DEMO</span></div>
+  <section class="card band-battery" aria-label="Band battery">
+    <div>
+      <h2>Band battery</h2>
+      <p id="dashboard-battery-status" class="battery-status" role="status">Band disconnected</p>
+    </div>
+    <output class="reading" id="dashboard-battery-level" aria-label="Band battery percentage" aria-live="off">—</output>
+  </section>
+
+  <div class="overview-grid" id="activity">
+    <section class="card activity-card">
+      <div class="card-heading"><h2>Daily activity</h2></div>
+      <div class="activity-main">
+        <div class="progress-ring" id="activity-ring" aria-hidden="true"><div><strong id="goal-percent">0%</strong><span>of your goal</span></div></div>
+        <div class="step-value"><output class="reading" id="steps">0</output><span class="unit">simulated steps</span></div>
+      </div>
+      <div class="goal-row"><label for="goal">Daily step goal</label><input id="goal" type="number" min="1" max="100000" step="1" value="6000"></div>
+      <progress class="sr-only" id="goal-progress" max="6000" value="0" aria-label="Simulated step goal progress"></progress>
+      <p class="caption" id="goal-label">0 of 6,000 simulated steps</p>
+    </section>
+
+    <section class="card pulse-card">
+      <div class="card-heading"><h2><span class="heart-icon" aria-hidden="true">♥</span> Heart rate</h2><span class="small-label">SIMULATED · LIVE</span></div>
+      <div class="pulse-headline"><output class="reading" id="pulse" aria-live="off">72</output><span class="unit">bpm</span><span class="sample-pill">Optical pulse sensor</span></div>
+      <div class="chart-wrap"><canvas id="pulse-chart" role="img" aria-label="Simulated heart rate over the last 60 samples">Heart-rate history. The current reading is displayed above.</canvas></div>
+      <div class="chart-labels"><span>Last 60 samples</span><span>Now</span></div>
+    </section>
+  </div>
+
+  <div class="simulation-bar">
+    <span class="simulation-label">Try your band</span>
+    <div class="controls">
+      <button id="motion-toggle" class="button violet" type="button" aria-pressed="false">Simulate movement</button>
+      <button id="pause" class="button subtle" type="button">Pause simulation</button>
+      <button id="reset" class="button ghost" type="button">Reset</button>
+    </div>
+  </div>
+
+  <div class="sensor-grid">
+    <section class="card sensor-card lavender">
+      <div class="card-heading"><h2>Wrist motion</h2><span class="sensor-symbol" aria-hidden="true">↝</span></div>
+      <output class="reading motion-reading" id="motion">Still</output><span class="unit">Motion sensor · simulated</span>
+      <div class="motion-bars" id="motion-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+    <section class="card sensor-card peach">
+      <div class="card-heading"><h2>Acceleration</h2><span class="sensor-symbol" aria-hidden="true">↗</span></div>
+      <div class="sensor-value"><output class="reading" id="acceleration" aria-live="off">1.00</output><span class="unit">g</span></div>
+      <span class="unit">Includes gravity · simulated</span>
+      <canvas class="sensor-trend" data-source="acceleration" data-color="#d78a45" aria-hidden="true"></canvas>
+    </section>
+    <section class="card sensor-card blue">
+      <div class="card-heading"><h2>Rotation rate</h2><span class="sensor-symbol" aria-hidden="true">⟳</span></div>
+      <div class="sensor-value"><output class="reading" id="rotation" aria-live="off">0</output><span class="unit">°/s</span></div>
+      <span class="unit">Gyroscope · simulated</span>
+      <canvas class="sensor-trend" data-source="rotation" aria-hidden="true"></canvas>
+    </section>
+    <section class="card sensor-card pink">
+      <div class="card-heading"><h2>Blood oxygen</h2><span class="sensor-symbol" aria-hidden="true">O₂</span></div>
+      <div class="sensor-value"><output class="reading" id="oxygen" aria-live="off">98</output><span class="unit">%</span></div>
+      <span class="unit"><span id="oxygen-quality">Stationary SpO₂ example · simulated</span></span>
+      <canvas class="sensor-trend" data-source="oxygen" data-color="#d46e99" aria-hidden="true"></canvas>
+    </section>
+    <section class="card sensor-card lavender">
+      <div class="card-heading"><h2>Single-lead ECG</h2></div>
+      <p>Touch the outer electrode with the opposite hand to record a short tracing in the proposed band.</p>
+      <details><summary>View simulated ECG</summary><svg viewBox="0 0 240 60" role="img" aria-label="Illustrative ECG tracing with three repeating beats"><path d="M0 38h12q5 -8 10 0h6l3 5 4 -32 5 40 4 -13h6q8 -13 16 0h26q5 -8 10 0h6l3 5 4 -32 5 40 4 -13h6q8 -13 16 0h26q5 -8 10 0h6l3 5 4 -32 5 40 4 -13h6q8 -13 16 0h14" fill="none" stroke="currentColor" stroke-width="2"/></svg><p>Illustrative waveform. MAX30001 hardware evaluation is planned.</p></details>
+    </section>
+    <section class="card sensor-card blue">
+      <div class="card-heading"><h2>Skin conductance</h2></div>
+      <p>Two proposed wrist contacts track changes in sweat-related electrical conductance.</p>
+      <details><summary>View simulated EDA sample</summary><p><strong>4.2 µS</strong> at rest in this generated example. Movement, heat and contact affect the reading. AD5940 hardware evaluation is planned.</p></details>
+    </section>
+  </div>
+
+  <div class="section-heading"><div><p class="eyebrow">SMALL HABITS, EVERY DAY</p><h2>Make space for yourself</h2></div></div>
+  <div class="wellness-grid">
+    <section class="card wellness-card" id="wellness">
+      <div class="card-heading"><h2>Wellness journal</h2><span class="tag">Manual entries</span></div>
+      <p>Keep your daily habits in one place.</p>
+      <form id="entry-form">
+        <label class="field-label" for="tracker">What would you like to log?</label>
+        <select id="tracker"></select>
+        <div id="entry-fields"></div>
+        <button type="submit" class="button primary save-button">Save entry <span aria-hidden="true">↗</span></button>
+      </form>
+      <p id="log-status" role="status"></p>
+      <div class="history-heading"><h3>Your history</h3><span class="small-label">THIS BROWSER</span></div>
+      <p id="history-summary"></p>
+      <ul id="history"></ul>
+      <p class="storage-note">Entries are saved locally when browser storage is available.</p>
+    </section>
+    <div class="fitness-stack" id="fitness">
+      <section class="card workout-card">
+        <div class="card-heading"><h2>Time to move</h2></div>
+        <label class="field-label" for="workout-type">Choose your workout</label>
+        <select id="workout-type"><option>Walking</option><option>Running</option><option>Cycling</option></select>
+        <div class="workout-row"><output id="workout-time" aria-live="off">00:00</output><button id="workout" type="button" class="button primary">Start workout</button></div>
+        <p class="caption">Finish a session to save it to your journal.</p>
+      </section>
+      <section class="card breathing-card">
+        <div class="breathing-copy"><p class="eyebrow">A MOMENT FOR YOU</p><h2>Take a breather.</h2><p id="breathing-status" role="status">One minute. A gentler pace.</p><button id="breathe" type="button" class="button white">Start guided breathing</button></div>
+        <div id="breathing-orb" class="breathing-orb" aria-hidden="true"><span></span></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="card a1c-section" id="hba1c" aria-labelledby="a1c-title">
+    <div class="card-heading"><div><p class="eyebrow">RESEARCH DATA DEMO</p><h2 id="a1c-title">HbA1c & glucose insights</h2></div><a class="button violet" href="#glucose">Open glucose lab ↗</a></div>
+    <p>Keep your lab results alongside a glucose-based estimate. HbA1c reflects roughly three months; GMI summarizes the selected glucose data and can differ from your lab result.</p>
+    <div class="a1c-grid">
+      <article class="a1c-estimate">
+        <div class="card-heading"><h3>Glucose management indicator</h3><span class="tag violet-tag">SIMULATED</span></div>
+        <div class="a1c-value"><output id="gmi-value">—</output><span id="gmi-unit" hidden>% GMI</span></div>
+        <p id="gmi-status" role="status"></p>
+        <p class="caption">Demo estimate only. The research band has no validated glucose or HbA1c measurement capability.</p>
+      </article>
+      <article class="a1c-lab">
+        <div class="card-heading"><h3>Latest lab HbA1c</h3><span class="tag">Manually logged</span></div>
+        <div class="a1c-value"><output id="a1c-lab-value">—</output><span>% HbA1c</span></div>
+        <p id="a1c-lab-date">Add a result from your laboratory report.</p>
+        <form id="a1c-form" class="a1c-form">
+          <label>Lab HbA1c (%)<input id="a1c-result" type="number" min="1" max="30" step="0.1" required placeholder="e.g. 5.6"></label>
+          <label>Test date<input id="a1c-date" type="date" required></label>
+          <button class="button primary" type="submit">Save lab result</button>
+        </form>
+        <p id="a1c-save-status" role="status"></p>
+      </article>
+    </div>
+    <div class="a1c-data-heading"><div><h3>Your demo data, at a glance</h3><p id="a1c-window"></p></div><label class="field-label">Preview dataset<select id="a1c-dataset"><option value="full">14 days · complete demo</option><option value="partial">3 days · insufficient data</option><option value="empty">No glucose data</option></select></label></div>
+    <div class="a1c-metrics">
+      <div><span>Mean glucose</span><strong id="a1c-mean">—</strong><small>mg/dL · simulated</small></div>
+      <div><span>Data coverage</span><strong id="a1c-coverage">—</strong><small>70% minimum for display</small></div>
+      <div><span>Readings available</span><strong id="a1c-count">—</strong><small>of 4,032 five-minute slots</small></div>
+      <div><span>Days with readings</span><strong id="a1c-days">—</strong><small>within a 14-day window</small></div>
+    </div>
+    <div class="a1c-coverage-track"><progress id="a1c-progress" max="100" value="0" aria-label="Glucose data coverage"></progress><span id="a1c-needed"></span></div>
+    <div class="a1c-chart-heading"><h3>Daily average glucose</h3><span class="small-label">SIMULATED · mg/dL</span></div>
+    <div id="a1c-chart" class="a1c-chart" aria-label="Fourteen daily average glucose values"></div>
+    <details><summary>How this estimate works<span aria-hidden="true">+</span></summary><p>GMI (%) = 3.31 + 0.02392 × mean CGM glucose (mg/dL). This preview requires at least 70% of the 4,032 expected five-minute samples in a full 14-day window (2,823 readings). Duplicate time slots do not increase coverage. Data gaps can still bias an estimate.</p><p>All glucose values here are generated for a software demonstration. Manual glucose journal entries and the optical experiment are excluded. Real-world use would require validated continuous glucose monitoring (CGM) data and clinical validation; more simulated data cannot establish accuracy or suitability for infants. This prototype does not diagnose diabetes.</p><p>References: <a href="https://diabetesjournals.org/care/article/42/4/e60/36083/Glucose-Management-Indicator-GMI-Insights-and" target="_blank" rel="noopener noreferrer">GMI calculation</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/" target="_blank" rel="noopener noreferrer">CGM data sufficiency</a> · <a href="https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test" target="_blank" rel="noopener noreferrer">Understanding the HbA1c lab test</a></p></details>
+    <details><summary>Saved lab results<span aria-hidden="true">+</span></summary><ul id="a1c-history"></ul><p class="storage-note">Lab results stay in this browser when local storage is available. Demo glucose data is generated separately on each page load.</p></details>
+  </section>
+
+  <section class="card experiment" id="glucose">
+    <div class="card-heading"><div><p class="eyebrow">RESEARCH WORKSPACE</p><h2>Explore the glucose experiment</h2></div><span class="tag violet-tag">Simulated trials</span></div>
+    <p class="lab-intro">Compare a removable optical head on a bench fixture with a lab Raman instrument. Each comparison uses six still trials and six moving trials per instrument.</p>
+    <div class="lab-controls">
+      <div class="lab-field"><label for="reference" class="field-label">Prepared sample</label><select id="reference"><option value="60">60 mg/dL</option><option value="100" selected>100 mg/dL</option><option value="160">160 mg/dL</option></select></div>
+      <button id="run" type="button" class="button primary">Run comparison <span aria-hidden="true">↗</span></button>
+      <p id="scan" role="status">Wrist state is still.</p>
+    </div>
+    <div id="comparison" hidden>
+      <h3 id="result-title"></h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Simulated glucose results"><table><thead><tr><th scope="col">Instrument & condition</th><th scope="col">Mean estimate</th><th scope="col">Mean absolute error</th><th scope="col">Standard deviation</th></tr></thead><tbody id="result-rows"></tbody></table></div>
+      <p id="interpretation"></p>
+    </div>
+    <details>
+      <summary>Understand your sensors & results<span aria-hidden="true">+</span></summary>
+      <dl class="explanation-grid">
+        <div><dt>Optical pulse sensor</dt><dd>Heart rate comes from the timing of pulse peaks. SpO₂ uses red and infrared signals and needs its own calibration and validation. Both displays currently use generated values.</dd></div>
+        <div><dt>Movement sensors</dt><dd>The accelerometer supports step counting. The gyroscope tracks wrist rotation. Together they can flag glucose scans for review when the wrist moves.</dd></div>
+        <div><dt>Glucose analysis</dt><dd>Mean absolute error describes typical concentration error. Standard deviation describes variation between repeated readings. This simulation adds larger errors to moving trials. Detection limits require real calibration data.</dd></div>
+      </dl>
+    </details>
+  </section>
+  <footer>BHARATI <span>Made for your next discovery.</span><a href="#main">Back to top ↑</a></footer>
+</main>
+<script>
+  const byId = id => document.getElementById(id);
+  const scan = byId('scan');
+  const pause = byId('pause');
+  const motionToggle = byId('motion-toggle');
+  const comparison = byId('comparison');
+  const resultRows = byId('result-rows');
+  const baseline = { heartRateBpm: 72, stepCount: 0, moving: false, accelerationG: 1, rotationDps: 0, oxygenPercent: 98 };
+  const trialOffsets = [
+    { label: 'Lab Raman · still', offsets: [-2, -1, 0, 1, 2, 0] },
+    { label: 'Lab Raman · moving', offsets: [-5, -3, 1, 4, 5, -2] },
+    { label: 'Bench fixture · still', offsets: [-5, -3, 1, 2, 4, 3] },
+    { label: 'Bench fixture · moving', offsets: [-16, -9, 5, 10, 17, -4] }
+  ];
+  let running = true;
+  let moving = false;
+  let sample = { ...baseline };
+
+  // Future Bluetooth readings can use the same display function.
+  function renderReading(reading) {
+    byId('pulse').textContent = reading.heartRateBpm;
+    byId('steps').textContent = reading.stepCount;
+    byId('motion').textContent = reading.moving ? 'Moving' : 'Still';
+    byId('motion-bars').classList.toggle('is-moving', reading.moving);
+    byId('acceleration').textContent = reading.accelerationG.toFixed(2);
+    byId('rotation').textContent = reading.rotationDps;
+    byId('oxygen').textContent = reading.moving ? '—' : reading.oxygenPercent;
+    byId('oxygen-quality').textContent = reading.moving ? 'Reading withheld during simulated movement' : 'Stationary SpO₂ example · simulated';
+    byId('oxygen').closest('section').querySelector('canvas').hidden = reading.moving;
+    const goal = byId('goal').valueAsNumber;
+    if (Number.isInteger(goal) && goal >= 1 && goal <= 100000) {
+      byId('goal-progress').max = goal;
+      byId('goal-progress').value = reading.stepCount;
+      const percent = Math.min(100, reading.stepCount / goal * 100);
+      byId('activity-ring').style.setProperty('--progress', percent + '%');
+      byId('goal-percent').textContent = Math.round(percent) + '%';
+      byId('goal-label').textContent = reading.stepCount.toLocaleString() + ' of ' + goal.toLocaleString() + ' simulated steps';
+    }
+  }
+
+  function updateMotion() {
+    sample = { ...sample, moving, accelerationG: moving ? 1.28 : 1, rotationDps: moving ? 32 : 0 };
+    motionToggle.setAttribute('aria-pressed', String(moving));
+    motionToggle.textContent = moving ? 'Simulate stillness' : 'Simulate movement';
+    scan.textContent = moving ? 'Wrist movement flagged.' : 'Wrist state is still.';
+    renderReading(sample);
+  }
+
+  pause.addEventListener('click', () => {
+    running = !running;
+    pause.textContent = running ? 'Pause simulation' : 'Resume simulation';
+    byId('session-status').textContent = running ? 'Simulation running' : 'Simulation paused';
+  });
+
+  motionToggle.addEventListener('click', () => {
+    moving = !moving;
+    updateMotion();
+  });
+
+  byId('reset').addEventListener('click', () => {
+    moving = false;
+    sample = { ...baseline };
+    comparison.hidden = true;
+    updateMotion();
+  });
+
+  function mean(values) {
+    return values.reduce((sum, value) => sum + value, 0) / values.length;
+  }
+
+  function summarizeTrial(reference, offsets) {
+    const estimates = offsets.map(offset => reference + offset);
+    const average = mean(estimates);
+    const sumSquares = estimates.reduce((sum, value) => sum + (value - average) ** 2, 0);
+    return {
+      average,
+      absoluteError: mean(offsets.map(Math.abs)),
+      standardDeviation: Math.sqrt(sumSquares / (estimates.length - 1))
+    };
+  }
+
+  function glucoseUnit(value) {
+    return value.toFixed(1) + ' mg/dL';
+  }
+
+  byId('reference').addEventListener('change', () => {
+    comparison.hidden = true;
+  });
+
+  byId('run').addEventListener('click', () => {
+    const reference = Number(byId('reference').value);
+    const results = trialOffsets.map(trial => ({ label: trial.label, ...summarizeTrial(reference, trial.offsets) }));
+    resultRows.replaceChildren();
+    for (const { label, average, absoluteError, standardDeviation } of results) {
+      const row = resultRows.insertRow();
+      const heading = document.createElement('th');
+      heading.scope = 'row';
+      heading.textContent = label;
+      row.appendChild(heading);
+      for (const value of [average, absoluteError, standardDeviation]) {
+        row.insertCell().textContent = glucoseUnit(value);
+      }
+    }
+    const still = results.find(result => result.label === 'Bench fixture · still');
+    const movingTrial = results.find(result => result.label === 'Bench fixture · moving');
+    byId('result-title').textContent = 'Simulated results for a ' + reference + ' mg/dL sample';
+    byId('interpretation').textContent =
+      'In this simulation, bench fixture mean absolute error rises from ' + glucoseUnit(still.absoluteError) +
+      ' when still to ' + glucoseUnit(movingTrial.absoluteError) + ' during movement. These are generated test values.';
+    comparison.hidden = false;
+  });
+
+  setInterval(() => {
+    if (!running || document.hidden) return;
+    sample = {
+      heartRateBpm: (moving ? 94 : 72) + Math.floor(Math.random() * 7) - 3,
+      stepCount: sample.stepCount + (moving ? 2 : 0),
+      accelerationG: moving ? 1.1 + Math.random() * 0.55 : 0.98 + Math.random() * 0.04,
+      rotationDps: moving ? 18 + Math.floor(Math.random() * 48) : 0,
+      oxygenPercent: 97 + Math.floor(Math.random() * 3),
+      moving
+    };
+    renderReading(sample);
+  }, 1000);
+
+  byId('goal').addEventListener('input', () => renderReading(sample));
+
+  // Manual logs remain separate from simulated and future Bluetooth readings.
+  const trackers = {
+    Water: { amount: ['Water (mL)', 1, 5000, 1] },
+    Food: { note: 'Meal', amount: ['Calories (kcal)', 0, 5000, 1] },
+    Sleep: { amount: ['Sleep duration (hours)', 0, 24, 0.1] },
+    Exercise: { note: 'Workout', amount: ['Duration (minutes)', 0, 1440, 0.01] },
+    Weight: { amount: ['Weight (kg)', 1, 500, 0.1] },
+    'Body composition': { amount: ['Body fat (%)', 0, 100, 0.1] },
+    'Blood glucose': { amount: ['Measured glucose (mg/dL)', 1, 1000, 1] },
+    Mood: { note: 'Mood or journal note' },
+    Stress: { amount: ['Self-rated stress (0–10)', 0, 10, 1] },
+    Medications: { note: 'Medication or supplement' },
+    'Cycle tracking': { note: 'Period start, end or symptom' }
+  };
+  const logKey = 'bharati-band-wellness-v1';
+  let entries = [];
+  let persistent = true;
+  let workoutStart = null;
+  let breathingTimer = null;
+  try {
+    const saved = JSON.parse(localStorage.getItem(logKey) || '[]');
+    if (Array.isArray(saved)) entries = saved.filter(entry =>
+      entry && Object.hasOwn(trackers, entry.tracker) &&
+      typeof entry.note === 'string' && Number.isFinite(Date.parse(entry.date)) &&
+      (entry.amount === null || Number.isFinite(entry.amount))
+    );
+  } catch {
+    persistent = false;
+  }
+
+  function saveEntries(message) {
+    try {
+      localStorage.setItem(logKey, JSON.stringify(entries));
+      persistent = true;
+    } catch {
+      persistent = false;
+    }
+    byId('log-status').textContent = message + (persistent ? '' : ' Browser storage is unavailable. Changes last until you close or refresh the page.');
+    renderHistory();
+  }
+
+  function addEntry(tracker, note, amount) {
+    entries.unshift({ tracker, note, amount, date: new Date().toISOString() });
+    saveEntries('Entry saved.');
+  }
+
+  function renderHistory() {
+    const tracker = byId('tracker').value;
+    const history = byId('history');
+    const matching = entries.filter(entry => entry.tracker === tracker);
+    history.replaceChildren();
+    byId('history-summary').textContent = matching.length ? matching.length + ' saved entries for ' + tracker.toLowerCase() + '.' : 'No entries for this tracker.';
+    for (const entry of matching) {
+      const row = document.createElement('li');
+      const amountLabel = trackers[tracker].amount?.[0];
+      row.textContent = new Date(entry.date).toLocaleString() +
+        (entry.note ? ' · ' + entry.note : '') +
+        (entry.amount === null ? '' : ' · ' + amountLabel + ' ' + entry.amount);
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.textContent = 'Delete entry';
+      remove.addEventListener('click', () => {
+        entries.splice(entries.indexOf(entry), 1);
+        saveEntries('Entry deleted.');
+      });
+      row.appendChild(remove);
+      history.appendChild(row);
+    }
+  }
+
+  function renderEntryFields() {
+    const definition = trackers[byId('tracker').value];
+    const fields = byId('entry-fields');
+    fields.replaceChildren();
+    if (definition.note) appendField('note', definition.note, 'text');
+    if (definition.amount) appendField('amount', definition.amount[0], 'number', definition.amount.slice(1));
+    renderHistory();
+  }
+
+  function appendField(name, title, type, limits = []) {
+    const label = document.createElement('label');
+    label.textContent = title;
+    const input = document.createElement('input');
+    input.name = name;
+    input.type = type;
+    input.required = true;
+    if (type === 'number') [input.min, input.max, input.step] = limits.map(String);
+    else input.maxLength = 160;
+    label.appendChild(input);
+    byId('entry-fields').appendChild(label);
+  }
+
+  for (const tracker of Object.keys(trackers)) {
+    const option = document.createElement('option');
+    option.textContent = tracker;
+    byId('tracker').appendChild(option);
+  }
+  byId('tracker').addEventListener('change', renderEntryFields);
+  renderEntryFields();
+  byId('entry-form').addEventListener('submit', event => {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    const note = String(form.get('note') || '').trim();
+    if (form.has('note') && !note) {
+      byId('log-status').textContent = 'Enter a note before saving.';
+      return;
+    }
+    addEntry(byId('tracker').value, note, form.has('amount') ? Number(form.get('amount')) : null);
+    renderEntryFields();
+  });
+
+  function showWorkoutTime(seconds) {
+    byId('workout-time').textContent = [Math.floor(seconds / 60), seconds % 60]
+      .map(value => String(value).padStart(2, '0')).join(':');
+  }
+  byId('workout').addEventListener('click', () => {
+    if (workoutStart === null) {
+      workoutStart = Date.now();
+      byId('workout-type').disabled = true;
+      byId('workout').textContent = 'Finish and save';
+      showWorkoutTime(0);
+      return;
+    }
+    const duration = Date.now() - workoutStart;
+    showWorkoutTime(Math.floor(duration / 1000));
+    workoutStart = null;
+    byId('workout-type').disabled = false;
+    byId('workout').textContent = 'Start workout';
+    byId('tracker').value = 'Exercise';
+    addEntry('Exercise', byId('workout-type').value, Math.max(0.01, Number((duration / 60000).toFixed(2))));
+    renderEntryFields();
+  });
+  setInterval(() => {
+    if (workoutStart !== null && !document.hidden) showWorkoutTime(Math.floor((Date.now() - workoutStart) / 1000));
+  }, 1000);
+
+  function stopBreathing(message) {
+    clearInterval(breathingTimer);
+    breathingTimer = null;
+    byId('breathe').textContent = 'Start guided breathing';
+    byId('breathing-status').textContent = message;
+  }
+  byId('breathe').addEventListener('click', () => {
+    if (breathingTimer !== null) {
+      stopBreathing('Breathing session stopped.');
+      return;
+    }
+    const started = Date.now();
+    byId('breathe').textContent = 'Stop guided breathing';
+    byId('breathing-status').textContent = 'Breathe in gently.';
+    breathingTimer = setInterval(() => {
+      const seconds = Math.floor((Date.now() - started) / 1000);
+      if (seconds >= 60) {
+        stopBreathing('Breathing session complete.');
+        return;
+      }
+      const instruction = seconds % 10 < 4 ? 'Breathe in gently.' : 'Breathe out slowly.';
+      if (byId('breathing-status').textContent !== instruction) byId('breathing-status').textContent = instruction;
+    }, 250);
+  });
+</script>
+<script src="enhancements.js"></script>
+<script src="hba1c.js"></script>
+<script src="glass.js"></script>
+<script src="bench/telemetry.js?v=charge1"></script>
+<script src="story.js?v=charge1"></script>
+<script src="product.js"></script>
+</body>
+</html>

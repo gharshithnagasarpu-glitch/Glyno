@@ -1,0 +1,5 @@
+band: 54 symbols, 213 net-labeled pins, 6 intentionally open review pins, 0 board footprints, 0 trace segments.
+band one-end net review: CHARGE_INT_N
+puck: 20 symbols, 83 net-labeled pins, 8 intentionally open review pins, 0 board footprints, 0 trace segments.
+puck one-end net review: TX_NTC, TX_VS
+Structural capture checks only. KiCad ERC and DRC have not been run.

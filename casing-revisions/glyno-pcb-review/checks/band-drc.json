@@ -1,0 +1,1805 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T15:40:02",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.0",
+    "schematic_parity": [],
+    "source": "",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 30 [3V3] of U1 on F.Cu",
+                    "pos": {
+                        "x": 113.9,
+                        "y": 85.35
+                    },
+                    "uuid": "624c3d2d-30d0-4937-850f-ae7c14bacbb9"
+                },
+                {
+                    "description": "Pad 28 [3V3] of U1 on F.Cu",
+                    "pos": {
+                        "x": 113.1,
+                        "y": 85.35
+                    },
+                    "uuid": "4d3a94d8-7aea-464d-b33b-4eed4419ac75"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [3V3] of R32 on F.Cu",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 87.65
+                    },
+                    "uuid": "b03da79a-497b-4276-8739-51284cab57ef"
+                },
+                {
+                    "description": "Pad 30 [3V3] of U1 on F.Cu",
+                    "pos": {
+                        "x": 113.9,
+                        "y": 85.35
+                    },
+                    "uuid": "624c3d2d-30d0-4937-850f-ae7c14bacbb9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [3V3] of R31 on F.Cu",
+                    "pos": {
+                        "x": 118.3,
+                        "y": 81.9
+                    },
+                    "uuid": "654a386c-74a6-4866-91dc-791cad7b43b7"
+                },
+                {
+                    "description": "Pad 30 [3V3] of U1 on F.Cu",
+                    "pos": {
+                        "x": 113.9,
+                        "y": 85.35
+                    },
+                    "uuid": "624c3d2d-30d0-4937-850f-ae7c14bacbb9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 38 [CHG_AMBER_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 115.25,
+                        "y": 82.35
+                    },
+                    "uuid": "6bd45550-1d5a-4665-abdd-25674dd0e470"
+                },
+                {
+                    "description": "Pad 1 [CHG_AMBER_N] of D1 on F.Cu",
+                    "pos": {
+                        "x": 119.05,
+                        "y": 85.45
+                    },
+                    "uuid": "f80de38d-bfeb-48a5-8b2a-9ae8005d8ec1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 39 [CHG_GREEN_N] of U1 on F.Cu",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 81.95
+                    },
+                    "uuid": "1e18b222-ce9a-4051-8855-d8fbd1959597"
+                },
+                {
+                    "description": "Pad 1 [CHG_GREEN_N] of D2 on F.Cu",
+                    "pos": {
+                        "x": 119.05,
+                        "y": 88.45
+                    },
+                    "uuid": "6ad98690-7f39-45ab-84f0-070fe2846c06"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A2 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.1
+                    },
+                    "uuid": "9ad5a18b-6911-4885-9b48-486beb241d6f"
+                },
+                {
+                    "description": "Pad A1 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 83.1
+                    },
+                    "uuid": "2e192c13-ba2f-4806-aeeb-9647522f5fc9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A2 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.1
+                    },
+                    "uuid": "9ad5a18b-6911-4885-9b48-486beb241d6f"
+                },
+                {
+                    "description": "Pad A4 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.1
+                    },
+                    "uuid": "94c74b98-9c11-453d-864e-1ccbc4111b30"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A4 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.1
+                    },
+                    "uuid": "94c74b98-9c11-453d-864e-1ccbc4111b30"
+                },
+                {
+                    "description": "Pad A5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 83.1
+                    },
+                    "uuid": "a0c80c5f-c277-458f-b313-3eb8aff995ef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad A5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 83.1
+                    },
+                    "uuid": "a0c80c5f-c277-458f-b313-3eb8aff995ef"
+                },
+                {
+                    "description": "Pad E5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 84.7
+                    },
+                    "uuid": "7a45a315-099e-4586-904e-3565822c3b96"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad F5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.1
+                    },
+                    "uuid": "aef3a2a7-f071-4f19-8fb4-d9709919f78c"
+                },
+                {
+                    "description": "Pad E5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 84.7
+                    },
+                    "uuid": "7a45a315-099e-4586-904e-3565822c3b96"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad F5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.1
+                    },
+                    "uuid": "aef3a2a7-f071-4f19-8fb4-d9709919f78c"
+                },
+                {
+                    "description": "Pad 15 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 85.35
+                    },
+                    "uuid": "00e1292d-309e-4121-9088-d92255b1b1a2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 15 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 85.35
+                    },
+                    "uuid": "00e1292d-309e-4121-9088-d92255b1b1a2"
+                },
+                {
+                    "description": "Pad 33 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 116.3,
+                        "y": 85.35
+                    },
+                    "uuid": "873b85d2-4808-44a2-9daa-8216c80d6da0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 106.85,
+                        "y": 75.55
+                    },
+                    "uuid": "28cacae4-e9ae-4b82-aac1-ceb76af83389"
+                },
+                {
+                    "description": "Pad 1 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 106.85,
+                        "y": 74.45
+                    },
+                    "uuid": "78e07897-69f6-4d1a-a9eb-e47d36335bb9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 106.85,
+                        "y": 75.55
+                    },
+                    "uuid": "28cacae4-e9ae-4b82-aac1-ceb76af83389"
+                },
+                {
+                    "description": "Pad 15 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 106.7,
+                        "y": 85.35
+                    },
+                    "uuid": "00e1292d-309e-4121-9088-d92255b1b1a2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 55 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 74.45
+                    },
+                    "uuid": "85cf5242-4fd2-47ea-b1e7-85b35dc28fd7"
+                },
+                {
+                    "description": "Pad 1 [GND] of U1 on F.Cu",
+                    "pos": {
+                        "x": 106.85,
+                        "y": 74.45
+                    },
+                    "uuid": "78e07897-69f6-4d1a-a9eb-e47d36335bb9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B4 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.5
+                    },
+                    "uuid": "2cbf8be1-0429-4c27-9729-c1ecfa4ed1ac"
+                },
+                {
+                    "description": "Pad C4 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.9
+                    },
+                    "uuid": "c699eb22-2e5a-4dd3-b993-a8eedbb2ec48"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad C4 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.9
+                    },
+                    "uuid": "c699eb22-2e5a-4dd3-b993-a8eedbb2ec48"
+                },
+                {
+                    "description": "Pad C5 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 83.9
+                    },
+                    "uuid": "e095c3a5-a8ad-484a-9b94-6f1fa08467a1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B5 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 83.5
+                    },
+                    "uuid": "7def55f6-b16a-4fd1-8d8f-78bca53f7194"
+                },
+                {
+                    "description": "Pad B4 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.5
+                    },
+                    "uuid": "2cbf8be1-0429-4c27-9729-c1ecfa4ed1ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B1 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 83.5
+                    },
+                    "uuid": "1e9d73a1-62df-4e33-92c5-c0a41ce5f4de"
+                },
+                {
+                    "description": "Pad C1 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 83.9
+                    },
+                    "uuid": "ee538111-cf93-4599-9330-a283dc7408d9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad C1 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 83.9
+                    },
+                    "uuid": "ee538111-cf93-4599-9330-a283dc7408d9"
+                },
+                {
+                    "description": "Pad C2 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.9
+                    },
+                    "uuid": "e61a5362-eb6e-448a-89f5-d4b10a007238"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad B2 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.5
+                    },
+                    "uuid": "3b71486d-b237-4053-9c51-3cfb6af24b08"
+                },
+                {
+                    "description": "Pad B1 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 83.5
+                    },
+                    "uuid": "1e9d73a1-62df-4e33-92c5-c0a41ce5f4de"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D1 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 84.3
+                    },
+                    "uuid": "1425760d-633e-40a4-a3cf-ed158560a5e6"
+                },
+                {
+                    "description": "Pad D2 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 84.3
+                    },
+                    "uuid": "798a34db-8daf-41a2-9474-8a4cfd5671e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D2 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 84.3
+                    },
+                    "uuid": "798a34db-8daf-41a2-9474-8a4cfd5671e5"
+                },
+                {
+                    "description": "Pad D3 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 84.3
+                    },
+                    "uuid": "d0551b38-7413-4b09-9e07-1c6949da0c6d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D3 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 84.3
+                    },
+                    "uuid": "d0551b38-7413-4b09-9e07-1c6949da0c6d"
+                },
+                {
+                    "description": "Pad D4 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 84.3
+                    },
+                    "uuid": "8c6efabf-492a-48af-ba8e-642e79fb7795"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D4 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 84.3
+                    },
+                    "uuid": "8c6efabf-492a-48af-ba8e-642e79fb7795"
+                },
+                {
+                    "description": "Pad D5 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 84.3
+                    },
+                    "uuid": "9e63eb88-6cb5-47c2-9ba6-f947e335e73e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad E1 [WIRELESS_5V] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 84.7
+                    },
+                    "uuid": "c1785be1-07b5-48b5-81e0-c09e6f897ee2"
+                },
+                {
+                    "description": "Pad E2 [WIRELESS_5V] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 84.7
+                    },
+                    "uuid": "07b97cc8-5b6f-4613-8f7a-eaef6d8d0998"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad A1 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 83.1
+                    },
+                    "uuid": "2e192c13-ba2f-4806-aeeb-9647522f5fc9"
+                },
+                {
+                    "description": "Pad B1 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 83.5
+                    },
+                    "uuid": "1e9d73a1-62df-4e33-92c5-c0a41ce5f4de"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad C1 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 83.9
+                    },
+                    "uuid": "ee538111-cf93-4599-9330-a283dc7408d9"
+                },
+                {
+                    "description": "Pad D1 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 84.3
+                    },
+                    "uuid": "1425760d-633e-40a4-a3cf-ed158560a5e6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad D1 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 84.3
+                    },
+                    "uuid": "1425760d-633e-40a4-a3cf-ed158560a5e6"
+                },
+                {
+                    "description": "Pad E1 [WIRELESS_5V] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 84.7
+                    },
+                    "uuid": "c1785be1-07b5-48b5-81e0-c09e6f897ee2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad E1 [WIRELESS_5V] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 84.7
+                    },
+                    "uuid": "c1785be1-07b5-48b5-81e0-c09e6f897ee2"
+                },
+                {
+                    "description": "Pad F1 [RX_NTC] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 85.1
+                    },
+                    "uuid": "1cd50bec-1beb-46dd-be42-77182ff1699a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F1 [RX_NTC] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 85.1
+                    },
+                    "uuid": "1cd50bec-1beb-46dd-be42-77182ff1699a"
+                },
+                {
+                    "description": "Pad G1 [RX_COMA1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 85.5
+                    },
+                    "uuid": "8e4e892f-336b-4cfe-868c-49710dc9ea8f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F1 [RX_NTC] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 85.1
+                    },
+                    "uuid": "1cd50bec-1beb-46dd-be42-77182ff1699a"
+                },
+                {
+                    "description": "Pad F2 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.1
+                    },
+                    "uuid": "544541d2-d730-4dd6-8bbf-23a4948a7300"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G1 [RX_COMA1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 85.5
+                    },
+                    "uuid": "8e4e892f-336b-4cfe-868c-49710dc9ea8f"
+                },
+                {
+                    "description": "Pad H1 [RX_COMB1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 85.9
+                    },
+                    "uuid": "44c4c49c-d3ac-4958-a6e1-e93decfdea65"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G1 [RX_COMA1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 85.5
+                    },
+                    "uuid": "8e4e892f-336b-4cfe-868c-49710dc9ea8f"
+                },
+                {
+                    "description": "Pad G2 [RX_COMA2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.5
+                    },
+                    "uuid": "e984000b-8f6c-4b74-ba8c-63abf9d7f3b3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad H1 [RX_COMB1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 85.9
+                    },
+                    "uuid": "44c4c49c-d3ac-4958-a6e1-e93decfdea65"
+                },
+                {
+                    "description": "Pad H2 [RX_COMB2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.9
+                    },
+                    "uuid": "c5df3fa4-b38d-4cc0-a9e7-0b1ff4ef2806"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad A2 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.1
+                    },
+                    "uuid": "9ad5a18b-6911-4885-9b48-486beb241d6f"
+                },
+                {
+                    "description": "Pad B2 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.5
+                    },
+                    "uuid": "3b71486d-b237-4053-9c51-3cfb6af24b08"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad A2 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.1
+                    },
+                    "uuid": "9ad5a18b-6911-4885-9b48-486beb241d6f"
+                },
+                {
+                    "description": "Pad A3 [RX_IEXT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.1
+                    },
+                    "uuid": "da624fd2-676b-490f-9e1a-d13e61c8725f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad B2 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.5
+                    },
+                    "uuid": "3b71486d-b237-4053-9c51-3cfb6af24b08"
+                },
+                {
+                    "description": "Pad B3 [RX_BOOT1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.5
+                    },
+                    "uuid": "b3af7010-c5ce-4ca4-bea3-bc1efc598ba3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad C2 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.9
+                    },
+                    "uuid": "e61a5362-eb6e-448a-89f5-d4b10a007238"
+                },
+                {
+                    "description": "Pad D2 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 84.3
+                    },
+                    "uuid": "798a34db-8daf-41a2-9474-8a4cfd5671e5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad C2 [RX_AC2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 83.9
+                    },
+                    "uuid": "e61a5362-eb6e-448a-89f5-d4b10a007238"
+                },
+                {
+                    "description": "Pad C3 [RX_BOOT2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.9
+                    },
+                    "uuid": "68e87744-33fd-4f9e-89ae-191aa21443d7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad D2 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 84.3
+                    },
+                    "uuid": "798a34db-8daf-41a2-9474-8a4cfd5671e5"
+                },
+                {
+                    "description": "Pad E2 [WIRELESS_5V] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 84.7
+                    },
+                    "uuid": "07b97cc8-5b6f-4613-8f7a-eaef6d8d0998"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad E2 [WIRELESS_5V] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 84.7
+                    },
+                    "uuid": "07b97cc8-5b6f-4613-8f7a-eaef6d8d0998"
+                },
+                {
+                    "description": "Pad E3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 84.7
+                    },
+                    "uuid": "c2b8ffd9-bd9b-4b18-8f13-afe2f3fd9925"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad E2 [WIRELESS_5V] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 84.7
+                    },
+                    "uuid": "07b97cc8-5b6f-4613-8f7a-eaef6d8d0998"
+                },
+                {
+                    "description": "Pad F2 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.1
+                    },
+                    "uuid": "544541d2-d730-4dd6-8bbf-23a4948a7300"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F2 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.1
+                    },
+                    "uuid": "544541d2-d730-4dd6-8bbf-23a4948a7300"
+                },
+                {
+                    "description": "Pad G2 [RX_COMA2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.5
+                    },
+                    "uuid": "e984000b-8f6c-4b74-ba8c-63abf9d7f3b3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F2 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.1
+                    },
+                    "uuid": "544541d2-d730-4dd6-8bbf-23a4948a7300"
+                },
+                {
+                    "description": "Pad F3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.1
+                    },
+                    "uuid": "13f5574b-87a4-433a-95c8-66a7ed1cf68e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G2 [RX_COMA2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.5
+                    },
+                    "uuid": "e984000b-8f6c-4b74-ba8c-63abf9d7f3b3"
+                },
+                {
+                    "description": "Pad H2 [RX_COMB2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.9
+                    },
+                    "uuid": "c5df3fa4-b38d-4cc0-a9e7-0b1ff4ef2806"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G2 [RX_COMA2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.5
+                    },
+                    "uuid": "e984000b-8f6c-4b74-ba8c-63abf9d7f3b3"
+                },
+                {
+                    "description": "Pad G3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.5
+                    },
+                    "uuid": "2439d7f4-4e2c-4cff-b712-245a8165f97b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad H2 [RX_COMB2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 85.9
+                    },
+                    "uuid": "c5df3fa4-b38d-4cc0-a9e7-0b1ff4ef2806"
+                },
+                {
+                    "description": "Pad H3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.9
+                    },
+                    "uuid": "f93e9f2d-2d36-4c32-8f9e-ce356eedd0e8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad A3 [RX_IEXT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.1
+                    },
+                    "uuid": "da624fd2-676b-490f-9e1a-d13e61c8725f"
+                },
+                {
+                    "description": "Pad B3 [RX_BOOT1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.5
+                    },
+                    "uuid": "b3af7010-c5ce-4ca4-bea3-bc1efc598ba3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad A3 [RX_IEXT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.1
+                    },
+                    "uuid": "da624fd2-676b-490f-9e1a-d13e61c8725f"
+                },
+                {
+                    "description": "Pad A4 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.1
+                    },
+                    "uuid": "94c74b98-9c11-453d-864e-1ccbc4111b30"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad B3 [RX_BOOT1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.5
+                    },
+                    "uuid": "b3af7010-c5ce-4ca4-bea3-bc1efc598ba3"
+                },
+                {
+                    "description": "Pad C3 [RX_BOOT2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.9
+                    },
+                    "uuid": "68e87744-33fd-4f9e-89ae-191aa21443d7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad B3 [RX_BOOT1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.5
+                    },
+                    "uuid": "b3af7010-c5ce-4ca4-bea3-bc1efc598ba3"
+                },
+                {
+                    "description": "Pad B4 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.5
+                    },
+                    "uuid": "2cbf8be1-0429-4c27-9729-c1ecfa4ed1ac"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad C3 [RX_BOOT2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.9
+                    },
+                    "uuid": "68e87744-33fd-4f9e-89ae-191aa21443d7"
+                },
+                {
+                    "description": "Pad D3 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 84.3
+                    },
+                    "uuid": "d0551b38-7413-4b09-9e07-1c6949da0c6d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad C3 [RX_BOOT2] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 83.9
+                    },
+                    "uuid": "68e87744-33fd-4f9e-89ae-191aa21443d7"
+                },
+                {
+                    "description": "Pad C4 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.9
+                    },
+                    "uuid": "c699eb22-2e5a-4dd3-b993-a8eedbb2ec48"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad D3 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 84.3
+                    },
+                    "uuid": "d0551b38-7413-4b09-9e07-1c6949da0c6d"
+                },
+                {
+                    "description": "Pad E3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 84.7
+                    },
+                    "uuid": "c2b8ffd9-bd9b-4b18-8f13-afe2f3fd9925"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad E3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 84.7
+                    },
+                    "uuid": "c2b8ffd9-bd9b-4b18-8f13-afe2f3fd9925"
+                },
+                {
+                    "description": "Pad E4 [RX_VAA] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 84.7
+                    },
+                    "uuid": "db1a436d-83f1-4489-b8f3-a05b785d6b68"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad E3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 84.7
+                    },
+                    "uuid": "c2b8ffd9-bd9b-4b18-8f13-afe2f3fd9925"
+                },
+                {
+                    "description": "Pad F3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.1
+                    },
+                    "uuid": "13f5574b-87a4-433a-95c8-66a7ed1cf68e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.1
+                    },
+                    "uuid": "13f5574b-87a4-433a-95c8-66a7ed1cf68e"
+                },
+                {
+                    "description": "Pad G3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.5
+                    },
+                    "uuid": "2439d7f4-4e2c-4cff-b712-245a8165f97b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.1
+                    },
+                    "uuid": "13f5574b-87a4-433a-95c8-66a7ed1cf68e"
+                },
+                {
+                    "description": "Pad F4 [RX_VDD] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.1
+                    },
+                    "uuid": "151ee0df-a04f-436f-825c-b7bd0baa663e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.5
+                    },
+                    "uuid": "2439d7f4-4e2c-4cff-b712-245a8165f97b"
+                },
+                {
+                    "description": "Pad H3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.9
+                    },
+                    "uuid": "f93e9f2d-2d36-4c32-8f9e-ce356eedd0e8"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.5
+                    },
+                    "uuid": "2439d7f4-4e2c-4cff-b712-245a8165f97b"
+                },
+                {
+                    "description": "Pad G4 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.5
+                    },
+                    "uuid": "6a670a48-dfa8-43ef-846c-28ab359efb19"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad H3 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 92.7,
+                        "y": 85.9
+                    },
+                    "uuid": "f93e9f2d-2d36-4c32-8f9e-ce356eedd0e8"
+                },
+                {
+                    "description": "Pad H4 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.9
+                    },
+                    "uuid": "44c130bd-7ab6-4622-9e6c-5cef3d018480"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad A4 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.1
+                    },
+                    "uuid": "94c74b98-9c11-453d-864e-1ccbc4111b30"
+                },
+                {
+                    "description": "Pad B4 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.5
+                    },
+                    "uuid": "2cbf8be1-0429-4c27-9729-c1ecfa4ed1ac"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad C4 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 83.9
+                    },
+                    "uuid": "c699eb22-2e5a-4dd3-b993-a8eedbb2ec48"
+                },
+                {
+                    "description": "Pad D4 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 84.3
+                    },
+                    "uuid": "8c6efabf-492a-48af-ba8e-642e79fb7795"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad D4 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 84.3
+                    },
+                    "uuid": "8c6efabf-492a-48af-ba8e-642e79fb7795"
+                },
+                {
+                    "description": "Pad E4 [RX_VAA] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 84.7
+                    },
+                    "uuid": "db1a436d-83f1-4489-b8f3-a05b785d6b68"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad E4 [RX_VAA] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 84.7
+                    },
+                    "uuid": "db1a436d-83f1-4489-b8f3-a05b785d6b68"
+                },
+                {
+                    "description": "Pad E5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 84.7
+                    },
+                    "uuid": "7a45a315-099e-4586-904e-3565822c3b96"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad E4 [RX_VAA] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 84.7
+                    },
+                    "uuid": "db1a436d-83f1-4489-b8f3-a05b785d6b68"
+                },
+                {
+                    "description": "Pad F4 [RX_VDD] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.1
+                    },
+                    "uuid": "151ee0df-a04f-436f-825c-b7bd0baa663e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F4 [RX_VDD] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.1
+                    },
+                    "uuid": "151ee0df-a04f-436f-825c-b7bd0baa663e"
+                },
+                {
+                    "description": "Pad G4 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.5
+                    },
+                    "uuid": "6a670a48-dfa8-43ef-846c-28ab359efb19"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F4 [RX_VDD] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.1
+                    },
+                    "uuid": "151ee0df-a04f-436f-825c-b7bd0baa663e"
+                },
+                {
+                    "description": "Pad F5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.1
+                    },
+                    "uuid": "aef3a2a7-f071-4f19-8fb4-d9709919f78c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G4 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.5
+                    },
+                    "uuid": "6a670a48-dfa8-43ef-846c-28ab359efb19"
+                },
+                {
+                    "description": "Pad H4 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.9
+                    },
+                    "uuid": "44c130bd-7ab6-4622-9e6c-5cef3d018480"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G4 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.5
+                    },
+                    "uuid": "6a670a48-dfa8-43ef-846c-28ab359efb19"
+                },
+                {
+                    "description": "Pad G5 [RX_SERVICE_SDA] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.5
+                    },
+                    "uuid": "3ca8b1bc-7fd7-4f84-b1c6-b20e5c0360da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad H4 [<no net>] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 85.9
+                    },
+                    "uuid": "44c130bd-7ab6-4622-9e6c-5cef3d018480"
+                },
+                {
+                    "description": "Pad H5 [RX_SERVICE_SCL] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.9
+                    },
+                    "uuid": "b44abcec-7e3e-4aa6-897c-81fa97176459"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad A5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 83.1
+                    },
+                    "uuid": "a0c80c5f-c277-458f-b313-3eb8aff995ef"
+                },
+                {
+                    "description": "Pad B5 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 83.5
+                    },
+                    "uuid": "7def55f6-b16a-4fd1-8d8f-78bca53f7194"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad C5 [RX_AC1] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 83.9
+                    },
+                    "uuid": "e095c3a5-a8ad-484a-9b94-6f1fa08467a1"
+                },
+                {
+                    "description": "Pad D5 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 84.3
+                    },
+                    "uuid": "9e63eb88-6cb5-47c2-9ba6-f947e335e73e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad D5 [RX_VRECT] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 84.3
+                    },
+                    "uuid": "9e63eb88-6cb5-47c2-9ba6-f947e335e73e"
+                },
+                {
+                    "description": "Pad E5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 84.7
+                    },
+                    "uuid": "7a45a315-099e-4586-904e-3565822c3b96"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad F5 [GND] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.1
+                    },
+                    "uuid": "aef3a2a7-f071-4f19-8fb4-d9709919f78c"
+                },
+                {
+                    "description": "Pad G5 [RX_SERVICE_SDA] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.5
+                    },
+                    "uuid": "3ca8b1bc-7fd7-4f84-b1c6-b20e5c0360da"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1860 mm)",
+            "items": [
+                {
+                    "description": "Pad G5 [RX_SERVICE_SDA] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.5
+                    },
+                    "uuid": "3ca8b1bc-7fd7-4f84-b1c6-b20e5c0360da"
+                },
+                {
+                    "description": "Pad H5 [RX_SERVICE_SCL] of U8 on F.Cu",
+                    "pos": {
+                        "x": 93.5,
+                        "y": 85.9
+                    },
+                    "uuid": "b44abcec-7e3e-4aa6-897c-81fa97176459"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

@@ -1,0 +1,194 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T11:28:17",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.0",
+    "schematic_parity": [],
+    "source": "",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [3V3] of R32 on F.Cu",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 79.9
+                    },
+                    "uuid": "b03da79a-497b-4276-8739-51284cab57ef"
+                },
+                {
+                    "description": "Pad 1 [3V3] of R31 on F.Cu",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 81.9
+                    },
+                    "uuid": "654a386c-74a6-4866-91dc-791cad7b43b7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [AMBER_ANODE] of D1 on F.Cu",
+                    "pos": {
+                        "x": 119.05,
+                        "y": 83.85
+                    },
+                    "uuid": "dec4658e-efa6-4a94-b57d-533967d82283"
+                },
+                {
+                    "description": "Pad 2 [AMBER_ANODE] of R31 on F.Cu",
+                    "pos": {
+                        "x": 119.4,
+                        "y": 81.9
+                    },
+                    "uuid": "5cba7810-d487-41cb-bfd0-04e7ac57d2bc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GREEN_ANODE] of D2 on F.Cu",
+                    "pos": {
+                        "x": 119.05,
+                        "y": 86.85
+                    },
+                    "uuid": "8318dae3-b972-402b-89a4-b7ce53012add"
+                },
+                {
+                    "description": "Pad 2 [GREEN_ANODE] of R32 on F.Cu",
+                    "pos": {
+                        "x": 119.4,
+                        "y": 79.9
+                    },
+                    "uuid": "ec1eba19-1ec2-4349-a870-919e7d98474f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 69.0
+                    },
+                    "uuid": "234156c7-ac3d-4c3a-a3c1-603a10a0923a"
+                },
+                {
+                    "description": "Pad 2 [AMBER_ANODE] of R31 on F.Cu",
+                    "pos": {
+                        "x": 119.4,
+                        "y": 81.9
+                    },
+                    "uuid": "5cba7810-d487-41cb-bfd0-04e7ac57d2bc"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3500 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 69.0
+                    },
+                    "uuid": "234156c7-ac3d-4c3a-a3c1-603a10a0923a"
+                },
+                {
+                    "description": "Pad 2 [GREEN_ANODE] of R32 on F.Cu",
+                    "pos": {
+                        "x": 119.4,
+                        "y": 79.9
+                    },
+                    "uuid": "ec1eba19-1ec2-4349-a870-919e7d98474f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "PCB text 'U2' on B.Fab",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 80.0
+                    },
+                    "uuid": "5401081e-b8f8-425d-913d-3c8ee6f34e27"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "PCB text 'J4' on B.Fab",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 76.7
+                    },
+                    "uuid": "3cd05253-d419-4f1f-8535-abea66e14424"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "PCB text 'J5' on B.Fab",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 78.2
+                    },
+                    "uuid": "8cb85831-a536-41d9-883f-87d5ebdaf023"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        }
+    ]
+}

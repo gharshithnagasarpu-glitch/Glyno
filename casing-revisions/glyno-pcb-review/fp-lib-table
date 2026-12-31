@@ -1,0 +1,5 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "Glyno") (type "KiCad") (uri "${KIPRJMOD}/Glyno.pretty") (options "") (descr "Glyno draft land patterns"))
+ (lib (name "BHARATI") (type "KiCad") (uri "${KIPRJMOD}/BHARATI.pretty") (options "") (descr "Original band indicator footprints"))
+)
